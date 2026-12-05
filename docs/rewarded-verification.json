@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "single 50-coin credit despite duplicate callback",
+    "cooldown",
+    "closed no coins",
+    "error no coins"
+  ],
+  "realYandexAdTested": false
+}

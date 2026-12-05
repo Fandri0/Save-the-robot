@@ -1,0 +1,33 @@
+[
+  {
+    "number": 21,
+    "id": "station-21",
+    "name": "Дверца на одном винте",
+    "idea": "Жёлтый винт держит щит. Повесь на него дверцу у входа.",
+    "mechanics": [
+      "1 робот",
+      "1 крепления",
+      "2 пусковые"
+    ],
+    "simulationMs": 40,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {},
+    "solutionTrace": {
+      "validStart": true,
+      "used": 141,
+      "limit": 196,
+      "reachedEnd": true,
+      "clipped": [],
+      "points": 4
+    },
+    "denseInput": "won"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "SDK initialization and batch save restore before canvas; loading 0→100 and Game Ready once",
+    "Rewarded duplicate event grants 50 exactly once, saved through Bridge, 120s cooldown",
+    "Bridge balance and cooldown restored after reload",
+    "closed and late reward event grant nothing",
+    "failed and late reward event grant nothing",
+    "Platform pause and audio reasons remain independent",
+    "Interstitial request closes and returns control",
+    "Local mock platform cannot grant real currency",
+    "init failure offers retry before game starts",
+    "storage failure offers retry before game starts"
+  ],
+  "errors": [],
+  "realPlaygamaAdTested": false
+}

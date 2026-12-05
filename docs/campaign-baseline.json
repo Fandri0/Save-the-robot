@@ -1,0 +1,4104 @@
+[
+  {
+    "number": 1,
+    "id": "workshop",
+    "idea": "Робот с краю верстака. Закрой оба обхода",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 1,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 2,
+    "id": "side-raid",
+    "idea": "Дроны поднимаются снизу вдоль краёв опоры",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 3,
+    "id": "narrow-bench",
+    "idea": "Скоси крышу, чтобы груз сошёл в сторону",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 4,
+    "id": "edge",
+    "idea": "Спаси двух роботов на площадках разной высоты",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 5,
+    "id": "beam",
+    "idea": "Закрой короткой линией вход в нишу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 6,
+    "id": "crossfire",
+    "idea": "Отведи груз с верхней полки от робота",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 7,
+    "id": "cargo-airlock",
+    "idea": "Поймай робота над разрывом. Дроны идут снизу и сбоку",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 8,
+    "id": "ventilation",
+    "idea": "Поймай двух роботов одной линией над реактором",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 9,
+    "id": "offset-bridge",
+    "idea": "Отведи два груза и закрой нижний обход",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 10,
+    "id": "wind-tunnel",
+    "idea": "Удержи двух роботов под грузом и при боковом ветре",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 11,
+    "id": "reactor-ledge",
+    "idea": "Поймай падающего робота, оперев линию на борта бака",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 12,
+    "id": "last-stand",
+    "idea": "Робот скользит к краю. Поставь упор на нижней площадке",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 13,
+    "id": "cryo-docking",
+    "idea": "Закрой лаз коротким щитом, который цепляется за верхнюю кромку",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 14,
+    "id": "cryo-tandem",
+    "idea": "Спаси трёх роботов на асимметричных уступах одним щитом",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 15,
+    "id": "cryo-backdraft",
+    "idea": "Поймай робота на линии между скатами. Основная атака идёт снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 16,
+    "id": "cryo-freight",
+    "idea": "Перенаправь груз со ската в сторону от робота",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 17,
+    "id": "cryo-high-rail",
+    "idea": "Удержи робота на наклонном рельсе рядом с канавой",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 18,
+    "id": "cryo-elevator",
+    "idea": "Один робот над канавой, второй на полке. Поддержи обоих",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 19,
+    "id": "cryo-spare-bay",
+    "idea": "Робот падает после обрыва площадки. Заранее поставь ловушку",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 20,
+    "id": "cryo-evacuation",
+    "idea": "Два разных падения, косая опора и смена ветра",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 21,
+    "id": "station-21",
+    "idea": "Посади крышу на стойки и закрой обходы по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 22,
+    "id": "station-22",
+    "idea": "Закрой боковой вход коротким упором между кромками",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 23,
+    "id": "station-23",
+    "idea": "Перекрой нижний пролёт и поймай робота на линии",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 24,
+    "id": "station-24",
+    "idea": "Уложи наклонную крышу на стойки и отведи падающий груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 2,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 25,
+    "id": "station-25",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 26,
+    "id": "station-26",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 27,
+    "id": "station-27",
+    "idea": "Защити роботов на разных высотах одной ломаной линией",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 2,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 28,
+    "id": "station-28",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 29,
+    "id": "station-29",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 30,
+    "id": "station-30",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 31,
+    "id": "station-31",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 32,
+    "id": "station-32",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 33,
+    "id": "station-33",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 34,
+    "id": "station-34",
+    "idea": "Закрой боковой вход коротким упором между кромками",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 35,
+    "id": "station-35",
+    "idea": "Защити роботов на разных высотах одной ломаной линией",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 36,
+    "id": "station-36",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 37,
+    "id": "station-37",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 38,
+    "id": "station-38",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 39,
+    "id": "station-39",
+    "idea": "Найди опору для защиты и закрой подходы к роботу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 40,
+    "id": "station-40",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 41,
+    "id": "station-41",
+    "idea": "Уложи наклонную крышу на стойки и отведи падающий груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 42,
+    "id": "station-42",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 43,
+    "id": "station-43",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны. После задержки падает груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 44,
+    "id": "station-44",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 45,
+    "id": "station-45",
+    "idea": "Защити роботов на разных высотах одной ломаной линией",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 4,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 46,
+    "id": "station-46",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 47,
+    "id": "station-47",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 48,
+    "id": "station-48",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками. После задержки падает груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 49,
+    "id": "station-49",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 50,
+    "id": "station-50",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [
+      "robot 1 × platform (23.0)"
+    ],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 51,
+    "id": "station-51",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 52,
+    "id": "station-52",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 53,
+    "id": "station-53",
+    "idea": "Перекрой нижний пролёт и поймай робота на линии",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 54,
+    "id": "station-54",
+    "idea": "Защити роботов на разных высотах одной ломаной линией",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 2,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 55,
+    "id": "station-55",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 56,
+    "id": "station-56",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 57,
+    "id": "station-57",
+    "idea": "Уложи наклонную крышу на стойки и отведи падающий груз. Тяга разворачивается",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 58,
+    "id": "station-58",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 59,
+    "id": "station-59",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 60,
+    "id": "station-60",
+    "idea": "Защити роботов на разных высотах одной ломаной линией",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 9
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 61,
+    "id": "station-61",
+    "idea": "Перекрой нижний пролёт и поймай робота на линии",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 62,
+    "id": "station-62",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 63,
+    "id": "station-63",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 64,
+    "id": "station-64",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 65,
+    "id": "station-65",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 66,
+    "id": "station-66",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 67,
+    "id": "station-67",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками. Тяга разворачивается",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 68,
+    "id": "station-68",
+    "idea": "Уложи наклонную крышу на стойки и отведи падающий груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 69,
+    "id": "station-69",
+    "idea": "Перекрой нижний пролёт и поймай робота на линии",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 70,
+    "id": "station-70",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 71,
+    "id": "station-71",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 72,
+    "id": "station-72",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 73,
+    "id": "station-73",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 74,
+    "id": "station-74",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 75,
+    "id": "station-75",
+    "idea": "Защити роботов на разных высотах одной ломаной линией. Подвесная балка мешает провести прямую крышу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 76,
+    "id": "station-76",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 77,
+    "id": "station-77",
+    "idea": "Зацепи крышу за стойки. В середине раунда ветер меняет сторону. Подвесная балка мешает провести прямую крышу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 78,
+    "id": "station-78",
+    "idea": "Перекрой нижний пролёт и поймай робота на линии",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 79,
+    "id": "station-79",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 80,
+    "id": "station-80",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками. Тяга разворачивается",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 81,
+    "id": "station-81",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 82,
+    "id": "station-82",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 83,
+    "id": "station-83",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 84,
+    "id": "station-84",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 85,
+    "id": "station-85",
+    "idea": "Собери мостик под скатом. Дроны поднимаются снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 86,
+    "id": "station-86",
+    "idea": "Защити роботов на разных высотах одной ломаной линией. После задержки падает груз. Подвесная балка мешает провести прямую крышу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 87,
+    "id": "station-87",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 88,
+    "id": "station-88",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 89,
+    "id": "station-89",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 90,
+    "id": "station-90",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 91,
+    "id": "station-91",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 92,
+    "id": "station-92",
+    "idea": "Подготовь опору под люком до того, как он провалится",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 7
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 93,
+    "id": "station-93",
+    "idea": "Перекрой боковой вход выше и ниже среднего зубца",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    }
+  },
+  {
+    "number": 94,
+    "id": "station-94",
+    "idea": "Защити роботов на разных высотах одной ломаной линией. Подвесная балка мешает провести прямую крышу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 95,
+    "id": "station-95",
+    "idea": "Проведи щит под подвесной балкой и опри его по краям",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 96,
+    "id": "station-96",
+    "idea": "Поймай роботов замкнутой линией над провалом. Дроны летят и снизу",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 1,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 97,
+    "id": "station-97",
+    "idea": "Обведи высокую стойку и перекрой проходы по обе стороны. После задержки падает груз",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 5
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 98,
+    "id": "station-98",
+    "idea": "Удержи двоих над разными провалами. Один край настила выше другого",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 0
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 99,
+    "id": "station-99",
+    "idea": "Нарисуй замкнутую капсулу и посади её между бортиками",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 3
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  },
+  {
+    "number": 100,
+    "id": "station-100",
+    "idea": "Спаси троих под грузом и удержи щит, когда развернётся тяга",
+    "issues": [],
+    "test": [],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 9,
+        "valid": 6
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    }
+  }
+]

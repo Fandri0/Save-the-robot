@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1040" viewBox="0 0 420 520">
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L5 3L0 6" fill="none" stroke="#cf345c" stroke-width="1.6"/></marker></defs>
+<rect width="420" height="520" rx="12" fill="#edf4ed"/>
+<g font-family="Arial,sans-serif" fill="#203e49">
+<text x="22" y="30" font-size="20" font-weight="bold">Решение уровня 47</text>
+<text x="22" y="52" font-size="12">Одна ломаная линия через оба винта</text>
+<g fill="#527a7b" stroke="#294a51" stroke-width="3">
+<rect x="211" y="224" width="134" height="16" rx="4"/>
+<rect x="192" y="425" width="132" height="16" rx="4"/>
+<rect x="54" y="263" width="57" height="16" rx="4"/>
+<rect x="27" y="338" width="52" height="34" rx="8"/>
+<rect x="329" y="341" width="52" height="34" rx="8"/>
+</g>
+<g fill="#efab6e"><rect x="39" y="351" width="28" height="6" rx="3"/><rect x="341" y="354" width="28" height="6" rx="3"/></g>
+<rect x="241" y="384" width="36" height="39" rx="9" fill="#fff9e6" stroke="#294a51" stroke-width="3"/>
+<rect x="246" y="389" width="26" height="19" rx="7" fill="#233e53"/>
+<g fill="#71dcd4"><circle cx="254" cy="398" r="3"/><circle cx="264" cy="398" r="3"/></g>
+<g fill="#dcb8f4" fill-opacity=".5" stroke="#9161b5" stroke-width="2"><circle cx="170" cy="229" r="19"/><circle cx="286" cy="320" r="18"/></g>
+<g fill="#9161b5"><path d="M170 221l6 8-6 8-6-8zM286 312l6 8-6 8-6-8z"/></g>
+<circle cx="367" cy="157" r="8" fill="#b58ad3" stroke="#344d5a" stroke-width="2"/>
+<path d="M357 157H170V320H390" stroke="#985ec4" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<text x="262" y="147" font-size="11" fill="#794a9f">луч идёт влево</text>
+<path d="M204 123L145 182L138 249L138 288L200 350" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 123L145 182L138 249L138 288L200 350" fill="none" stroke="#d33e62" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 143L164 163M138 225V247M158 308L178 328" fill="none" stroke="#cf345c" stroke-width="2.5" marker-end="url(#arr)"/>
+<g fill="#ffdc67" stroke="#203e49" stroke-width="2"><circle cx="144" cy="199" r="7"/><circle cx="140" cy="277" r="7"/></g>
+<g stroke="#203e49" stroke-width="2"><path d="M141 202l6-6M137 280l6-6"/></g>
+<circle cx="204" cy="123" r="8" fill="#d33e62" stroke="white" stroke-width="2"/>
+<text x="219" y="109" font-size="14" font-weight="bold" fill="#bd2f52">Начало</text>
+<path d="M218 113L208 120" stroke="#bd2f52" stroke-width="1.5"/>
+<text x="21" y="204" font-size="12" font-weight="bold">Вниз через</text><text x="21" y="220" font-size="12" font-weight="bold">оба винта</text>
+<path d="M112 207L132 204" stroke="#203e49"/>
+<text x="210" y="355" font-size="14" font-weight="bold" fill="#bd2f52">Конец</text>
+<text x="22" y="470" font-size="13">↙ К первому винту → вниз → ↘ вправо.</text>
+<text x="22" y="492" font-size="11" fill="#52676e">Пунктир показывает путь отражённого света.</text>
+</g>
+</svg>

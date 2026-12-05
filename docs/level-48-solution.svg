@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1040" viewBox="0 0 420 520">
+<defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#d33e62" stroke-width="1.8"/></marker>
+ <marker id="beam" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L5 3 L0 6" fill="none" stroke="#985ec4"/></marker>
+</defs>
+<rect width="420" height="520" rx="15" fill="#edf4ed"/>
+<g font-family="Arial,sans-serif" fill="#203e49">
+<text x="22" y="31" font-weight="bold" font-size="19">Решение уровня 48</text>
+<text x="22" y="52" font-size="12">Одна линия через два жёлтых винта</text>
+<g stroke="#294a51" stroke-width="3">
+<rect x="215" y="175" width="64" height="12" rx="3" fill="#edc66d"/>
+<rect x="211" y="422" width="113" height="16" rx="4" fill="#527a7b"/>
+<rect x="41" y="319" width="50" height="16" rx="4" fill="#527a7b"/>
+<circle cx="242" cy="130" r="14" fill="#839aa1"/>
+<circle cx="242" cy="130" r="5" fill="#405761"/>
+<rect x="318" y="157" width="54" height="35" rx="9" fill="#628084"/>
+<rect x="331" y="171" width="28" height="6" rx="3" fill="#efab6e"/>
+<rect x="49" y="391" width="52" height="34" rx="9" fill="#628084"/>
+<rect x="62" y="403" width="28" height="6" rx="3" fill="#efab6e"/>
+<rect x="244" y="380" width="36" height="39" rx="9" fill="#fff9e6"/>
+<rect x="249" y="385" width="26" height="19" rx="7" fill="#233e53"/>
+</g>
+<g fill="#71dcd4"><circle cx="257" cy="394" r="3"/><circle cx="267" cy="394" r="3"/></g>
+<circle cx="253" cy="117" r="18" fill="#dcb8f4" fill-opacity=".5" stroke="#9161b5" stroke-width="2"/>
+<path d="M253 109l6 8-6 8-6-8z" fill="#9161b5"/>
+<circle cx="154" cy="326" r="25" fill="#ffd494" fill-opacity=".6" stroke="#cf8e34" stroke-width="2"/>
+<circle cx="154" cy="326" r="7" fill="none" stroke="#946327" stroke-width="2"/>
+<circle cx="48" cy="250" r="8" fill="#b58ad3" stroke="#344d5a" stroke-width="2"/>
+<path d="M58 250H253V144" stroke="#985ec4" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#beam)"/>
+<text x="59" y="239" fill="#794a9f" font-size="11">луч</text>
+<path d="M146 357 L219 284 L281 222 L300 203" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 357 L219 284 L281 222 L300 203" fill="none" stroke="#d33e62" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183 320L209 294" fill="none" stroke="#d33e62" stroke-width="3" marker-end="url(#arrow)"/>
+<g fill="#ffdc67" stroke="#203e49" stroke-width="2">
+<circle cx="219" cy="283" r="7"/><circle cx="278" cy="225" r="7"/>
+</g>
+<g stroke="#203e49" stroke-width="2"><path d="M216 286l6-6M275 228l6-6"/></g>
+<circle cx="146" cy="357" r="8" fill="#d33e62" stroke="white" stroke-width="2"/>
+<text x="24" y="365" font-size="15" font-weight="bold" fill="#bd2f52">Начни здесь</text>
+<path d="M120 360L135 358" stroke="#bd2f52" stroke-width="1.5"/>
+<text x="278" y="288" font-size="13" font-weight="bold">Через оба</text>
+<text x="278" y="305" font-size="13" font-weight="bold">винта</text>
+<path d="M271 281L231 283" stroke="#203e49" fill="none"/>
+<text x="303" y="216" font-size="12" font-weight="bold" fill="#bd2f52">Конец</text>
+<text x="22" y="471" font-size="13">Веди снизу вверх ↗ и отпускай.</text>
+<text x="22" y="493" font-size="11" fill="#52676e">Схема повторяет расположение объектов уровня.</text>
+<rect y="507" width="420" height="13" fill="#c66752"/>
+</g>
+</svg>

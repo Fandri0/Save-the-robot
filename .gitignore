@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-playgama/
+*.local
+
+# Local browser QA profile data
+/artwork/cursor-qa-*/
+/artwork/playgama-qa/

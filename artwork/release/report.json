@@ -1,0 +1,83 @@
+{
+  "results": [
+    {
+      "test": "title",
+      "value": "Спаси робота"
+    },
+    {
+      "test": "initial-shop",
+      "coins": "0",
+      "rewardDisabled": true
+    },
+    {
+      "test": "insufficient-funds",
+      "disabled": true,
+      "hint": "Не хватает 950 монет"
+    },
+    {
+      "test": "level",
+      "n": 1,
+      "input": "mouse",
+      "state": "won",
+      "title": "Робот спасён",
+      "reward": "+20 монет",
+      "detail": "Щит выдержал 10 секунд",
+      "location": "workshop"
+    },
+    {
+      "test": "repeat",
+      "hidden": true,
+      "state": "won"
+    },
+    {
+      "test": "level",
+      "n": 21,
+      "input": "touch",
+      "state": "won",
+      "title": "Робот спасён",
+      "reward": "+30 монет",
+      "detail": "Щит выдержал 10 секунд",
+      "location": "garden"
+    },
+    {
+      "test": "level",
+      "n": 47,
+      "input": "mouse",
+      "state": "won",
+      "title": "Робот спасён",
+      "reward": "+40 монет",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "location": "spaceport"
+    },
+    {
+      "test": "level",
+      "n": 72,
+      "input": "touch",
+      "state": "won",
+      "title": "Робот спасён",
+      "reward": "+55 монет",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "location": "ocean"
+    }
+  ],
+  "errors": [
+    "404 http://127.0.0.1:5174/sdk.js"
+  ],
+  "screens": [
+    "D:\\drawguard\\artwork\\release\\desktop-initial.png",
+    "D:\\drawguard\\artwork\\release\\desktop-shop.png",
+    "D:\\drawguard\\artwork\\release\\level-1-start.png",
+    "D:\\drawguard\\artwork\\release\\level-1-attack.png",
+    "D:\\drawguard\\artwork\\release\\level-1-result.png",
+    "D:\\drawguard\\artwork\\release\\level-1-attack.png",
+    "D:\\drawguard\\artwork\\release\\level-21-start.png",
+    "D:\\drawguard\\artwork\\release\\level-21-attack.png",
+    "D:\\drawguard\\artwork\\release\\level-21-result.png",
+    "D:\\drawguard\\artwork\\release\\level-47-start.png",
+    "D:\\drawguard\\artwork\\release\\level-47-attack.png",
+    "D:\\drawguard\\artwork\\release\\level-47-result.png",
+    "D:\\drawguard\\artwork\\release\\level-72-start.png",
+    "D:\\drawguard\\artwork\\release\\level-72-attack.png",
+    "D:\\drawguard\\artwork\\release\\level-72-result.png"
+  ]
+}

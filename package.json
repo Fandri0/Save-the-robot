@@ -1,0 +1,24 @@
+{
+  "name": "draw-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "check:campaign": "node tools/collect-solutions.mjs && node tools/check-campaign.mjs --probe",
+    "build": "npm run check && vite build",
+    "build:playgama": "npm run check && vite build --mode playgama --outDir dist-playgama",
+    "dev:playgama": "vite --mode playgama --host 127.0.0.1 --port 5181",
+    "preview:playgama": "vite preview --outDir dist-playgama --host 127.0.0.1 --port 5182",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@playgama/bridge": "2.5.0",
+    "phaser": "4.2.1"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}

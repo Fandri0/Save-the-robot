@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "production /sdk.js loader, delayed init, Game Ready exactly once after scene, language fallback",
+    "fresh balance zero; duplicate onRewarded grants exactly 50; cooldown active",
+    "balance and cooldown survive reload",
+    "closed grants no reward",
+    "error grants no reward",
+    "scene change never resends Game Ready"
+  ],
+  "errors": [],
+  "realYandexAdTested": false
+}

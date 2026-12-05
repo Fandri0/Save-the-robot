@@ -1,0 +1,811 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "results": [
+    {
+      "n": 1,
+      "id": "workshop",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 2,
+      "id": "side-raid",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 3,
+      "id": "narrow-bench",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 4,
+      "id": "edge",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 5,
+      "id": "beam",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 6,
+      "id": "crossfire",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 7,
+      "id": "cargo-airlock",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 8,
+      "id": "ventilation",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 9,
+      "id": "offset-bridge",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 10,
+      "id": "wind-tunnel",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 11,
+      "id": "reactor-ledge",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 12,
+      "id": "last-stand",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 13,
+      "id": "cryo-docking",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 14,
+      "id": "cryo-tandem",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 15,
+      "id": "cryo-backdraft",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 16,
+      "id": "cryo-freight",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 17,
+      "id": "cryo-high-rail",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 18,
+      "id": "cryo-elevator",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 19,
+      "id": "cryo-spare-bay",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 20,
+      "id": "cryo-evacuation",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 21,
+      "id": "station-21",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 22,
+      "id": "station-22",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 23,
+      "id": "station-23",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 24,
+      "id": "station-24",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 25,
+      "id": "station-25",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 26,
+      "id": "station-26",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 27,
+      "id": "station-27",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 28,
+      "id": "station-28",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 29,
+      "id": "station-29",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 30,
+      "id": "station-30",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 31,
+      "id": "station-31",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 32,
+      "id": "station-32",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 33,
+      "id": "station-33",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 34,
+      "id": "station-34",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 35,
+      "id": "station-35",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 36,
+      "id": "station-36",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 37,
+      "id": "station-37",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 38,
+      "id": "station-38",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 39,
+      "id": "station-39",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 40,
+      "id": "station-40",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 41,
+      "id": "station-41",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 42,
+      "id": "station-42",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 43,
+      "id": "station-43",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 44,
+      "id": "station-44",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 45,
+      "id": "station-45",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 46,
+      "id": "station-46",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 47,
+      "id": "station-47",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 48,
+      "id": "station-48",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 49,
+      "id": "station-49",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 50,
+      "id": "station-50",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 51,
+      "id": "station-51",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 52,
+      "id": "station-52",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 53,
+      "id": "station-53",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 54,
+      "id": "station-54",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 55,
+      "id": "station-55",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 56,
+      "id": "station-56",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 57,
+      "id": "station-57",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 58,
+      "id": "station-58",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 59,
+      "id": "station-59",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 60,
+      "id": "station-60",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 61,
+      "id": "station-61",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 62,
+      "id": "station-62",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 63,
+      "id": "station-63",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 64,
+      "id": "station-64",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 65,
+      "id": "station-65",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 66,
+      "id": "station-66",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 67,
+      "id": "station-67",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 68,
+      "id": "station-68",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 69,
+      "id": "station-69",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 70,
+      "id": "station-70",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 71,
+      "id": "station-71",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 72,
+      "id": "station-72",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 73,
+      "id": "station-73",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 74,
+      "id": "station-74",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 75,
+      "id": "station-75",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 76,
+      "id": "station-76",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 77,
+      "id": "station-77",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 78,
+      "id": "station-78",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 79,
+      "id": "station-79",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 80,
+      "id": "station-80",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 81,
+      "id": "station-81",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 82,
+      "id": "station-82",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 83,
+      "id": "station-83",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Щит выдержал 10 секунд",
+      "canvasFits": true
+    },
+    {
+      "n": 84,
+      "id": "station-84",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 85,
+      "id": "station-85",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 86,
+      "id": "station-86",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 87,
+      "id": "station-87",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 88,
+      "id": "station-88",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 89,
+      "id": "station-89",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 90,
+      "id": "station-90",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 91,
+      "id": "station-91",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 92,
+      "id": "station-92",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 93,
+      "id": "station-93",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 94,
+      "id": "station-94",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 95,
+      "id": "station-95",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 96,
+      "id": "station-96",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 97,
+      "id": "station-97",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 98,
+      "id": "station-98",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 99,
+      "id": "station-99",
+      "input": "mouse",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    },
+    {
+      "n": 100,
+      "id": "station-100",
+      "input": "touch",
+      "phase": "won",
+      "detail": "Задание выполнено. Роботы в безопасности",
+      "canvasFits": true
+    }
+  ],
+  "errors": [],
+  "failure": "lost",
+  "retry": true,
+  "next": true,
+  "persistence": true,
+  "saved": 100
+}

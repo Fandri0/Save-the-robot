@@ -1,0 +1,14 @@
+{
+  "tool": "Built-in image_gen",
+  "garden": "Portrait cartoon robot greenhouse. Quiet light mint center, bold teal outlines, leaves, robotic coral flowers and irrigation at outer edges.",
+  "shared": "Create ONE production-ready portrait 2D game background, aspect 420:520. Cartoon robot physics puzzle. Art style polished hand-drawn cel animation, bold dark teal contours, large simple shapes, crisp clean edge highlights, restrained two-tone shading, cohesive friendly science fiction. Flat FRONT ORTHOGRAPHIC view. Reserve central 80% width and middle 85% height as empty LIGHT LOW-CONTRAST wall or softly tinted glass with very faint subtle seams. ALL scenery restricted to outermost side edges, top 8% and bottom 5%. Gameplay overlays will fill the center so nothing recognizable may clutter it. Full-bleed rectangle. No text, numbers, logos, UI, buttons, characters, robots, gameplay platforms or perspective floor. Theme: ",
+  "themes": {
+    "neon": "NEON CITY behind wide window. Indigo, cyan, pink edge lights. City silhouettes and tiny hovering traffic confined to narrow left/right edges, stylized chunky neon window frame. Center pale desaturated lavender-blue glass, very quiet and bright.",
+    "spaceport": "CARGO SPACEPORT. Clean cartoon hangar with orange and steel-blue corner crane machinery, stacked cargo boxes at the extreme side margins and hatch framing across top. Cream/light peach quiet central hangar wall. Strong readable industrial forms.",
+    "clouds": "CLOUD POWER STATION high in the sky. Turquoise and white corner machinery, large simple yellow turbine rims only at outer side edges, soft cloud puffs at side margins. Wide empty very pale sky-blue center, no clouds in center. Airy bright atmosphere.",
+    "mushrooms": "ALIEN MUSHROOM RESEARCH CAVE. Large chunky purple and mint bioluminescent mushroom caps at outer edges, peach crystals, scientific edge pipes. Pale desaturated lilac center wall smoothly empty. Cute magical alien science atmosphere.",
+    "ocean": "UNDERWATER LABORATORY. Massive rounded porthole framing at sides, coral and seaweed outside frame at extreme sides, occasional tiny edge bubbles. Navy/cyan/orange trim. Center empty pale aqua glass, high luminance. No animals across play area.",
+    "forge": "SOLAR FORGE next to a star. Copper pipes, chunky maroon framing and golden edge thermal vents, golden stellar glow through narrow edge windows. Center empty pale warm peach insulated wall, cool dark teal contours, cheerful cartoon engineering.",
+    "core": "SPACE STATION CENTRAL ENERGY CORE. Indigo and lilac machinery at edges, luminous turquoise arc rim framing at top, tiny star field visible only through extreme side windows. Center empty pale desaturated blue-lavender wall. Grand finale atmosphere with elegant strong geometry, no floating objects in gameplay area."
+  }
+}

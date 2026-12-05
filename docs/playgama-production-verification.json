@@ -1,0 +1,9 @@
+{
+  "platform": "mock",
+  "version": "2.5.0",
+  "rewardHidden": true,
+  "coins": "0",
+  "errors": [],
+  "realBridgeTested": true,
+  "realAdTested": false
+}

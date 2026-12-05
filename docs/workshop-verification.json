@@ -1,0 +1,613 @@
+[
+  {
+    "number": 1,
+    "id": "workshop",
+    "name": "Первый люк",
+    "idea": "Положи линию поперёк щели между двумя полками.",
+    "mechanics": [
+      "1 робот",
+      "1 пусковые"
+    ],
+    "simulationMs": 34,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 1,
+        "tried": 12,
+        "valid": 10
+      },
+      "дуга": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 1,
+        "tried": 1,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 113,
+      "limit": 152,
+      "reachedEnd": true,
+      "points": 2
+    },
+    "previousSolution": "invalid"
+  },
+  {
+    "number": 2,
+    "id": "side-raid",
+    "name": "Левый шлюз",
+    "idea": "Поставь линию вертикально на порог, сразу за левым краем козырька.",
+    "mechanics": [
+      "1 робот",
+      "1 пусковые"
+    ],
+    "simulationMs": 23,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 13
+      },
+      "дуга": {
+        "win": 1,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 1,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 106,
+      "limit": 131,
+      "reachedEnd": true,
+      "points": 2
+    },
+    "previousSolution": "lost"
+  },
+  {
+    "number": 3,
+    "id": "narrow-bench",
+    "name": "Ремонтный пролёт",
+    "idea": "Соедини нижние полки, чтобы поймать падающего робота.",
+    "mechanics": [
+      "1 робот",
+      "разлом",
+      "1 пусковые"
+    ],
+    "simulationMs": 23,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 2,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 12,
+        "valid": 8
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 1,
+        "valid": 0
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 117,
+      "limit": 136,
+      "reachedEnd": true,
+      "points": 2
+    },
+    "previousSolution": "lost"
+  },
+  {
+    "number": 4,
+    "id": "edge",
+    "name": "Ветровая защёлка",
+    "idea": "Накрой верхний просвет и опусти концы за внешние края полок.",
+    "mechanics": [
+      "1 робот",
+      "лёд",
+      "боковой поток",
+      "2 пусковые"
+    ],
+    "simulationMs": 33,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 12
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 204,
+      "limit": 211,
+      "reachedEnd": true,
+      "points": 4
+    },
+    "previousSolution": "lost"
+  },
+  {
+    "number": 5,
+    "id": "beam",
+    "name": "Диспетчерская в два яруса",
+    "idea": "Соедини одной линией оба правых проёма. Обогни выступ средней площадки.",
+    "mechanics": [
+      "2 робота",
+      "2 пусковые"
+    ],
+    "simulationMs": 34,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 15
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 173,
+      "limit": 262,
+      "reachedEnd": true,
+      "points": 5
+    },
+    "previousSolution": "invalid"
+  },
+  {
+    "number": 6,
+    "id": "crossfire",
+    "name": "Съезд с рельса",
+    "idea": "Продли ледяной рельс до правой полки и сделай бортик там, где робот остановится.",
+    "mechanics": [
+      "1 робот",
+      "лёд",
+      "хладагент",
+      "2 пусковые"
+    ],
+    "simulationMs": 30,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 15
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 174,
+      "limit": 182,
+      "reachedEnd": true,
+      "points": 5
+    },
+    "previousSolution": "invalid"
+  },
+  {
+    "number": 7,
+    "id": "cargo-airlock",
+    "name": "Карман для ядра",
+    "idea": "Наклони щит вправо. Груз должен уйти за край настила.",
+    "mechanics": [
+      "1 робот",
+      "1 груз",
+      "2 пусковые"
+    ],
+    "simulationMs": 30,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 11
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 194,
+      "limit": 226,
+      "reachedEnd": true,
+      "points": 2
+    },
+    "previousSolution": "invalid"
+  },
+  {
+    "number": 8,
+    "id": "ventilation",
+    "name": "Срыв крепления",
+    "idea": "Подготовь под аварийной площадкой запасной настил и обойди выступ.",
+    "mechanics": [
+      "1 робот",
+      "обвал",
+      "хладагент",
+      "2 пусковые"
+    ],
+    "simulationMs": 26,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 11
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 159,
+      "limit": 183,
+      "reachedEnd": true,
+      "points": 4
+    },
+    "previousSolution": "invalid"
+  },
+  {
+    "number": 9,
+    "id": "offset-bridge",
+    "name": "Два аварийных пролёта",
+    "idea": "Подхвати двух роботов одним настилом. В середине пройди над опорой.",
+    "mechanics": [
+      "2 робота",
+      "разлом",
+      "3 пусковые"
+    ],
+    "simulationMs": 32,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 10
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 1
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 299,
+      "limit": 324,
+      "reachedEnd": true,
+      "points": 6
+    },
+    "previousSolution": "lost"
+  },
+  {
+    "number": 10,
+    "id": "wind-tunnel",
+    "name": "Реверс в сортировочной",
+    "idea": "Обогни подвес, накрой оба верхних проёма и зацепи края щита за полки.",
+    "mechanics": [
+      "1 робот",
+      "1 груз",
+      "реверс",
+      "3 пусковые"
+    ],
+    "simulationMs": 36,
+    "issues": [],
+    "test": [
+      "won",
+      "won",
+      "won",
+      "won"
+    ],
+    "irrelevant": "lost",
+    "ink": true,
+    "shortcuts": {
+      "круг": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "крыша": {
+        "win": 0,
+        "tried": 2,
+        "valid": 0
+      },
+      "перекладина": {
+        "win": 0,
+        "tried": 15,
+        "valid": 13
+      },
+      "дуга": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      },
+      "источник": {
+        "win": 0,
+        "tried": 3,
+        "valid": 1
+      },
+      "каракуль": {
+        "win": 0,
+        "tried": 2,
+        "valid": 2
+      }
+    },
+    "solutionTrace": {
+      "validStart": true,
+      "used": 445,
+      "limit": 482,
+      "reachedEnd": true,
+      "points": 8
+    },
+    "previousSolution": "invalid"
+  }
+]
