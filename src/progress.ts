@@ -12,6 +12,7 @@ type Progress = {
   owned: string[];
   equipped: Record<SkinCategory, string>;
   adReward?: { id: string; nextAt: number };
+  audioMuted?: boolean;
 };
 
 let progress: Progress = {
@@ -43,6 +44,7 @@ function restoreProgress(raw: unknown) {
       equipped: { robot: (robot ?? catalogs.robot[0]).id, line: (line ?? catalogs.line[0]).id, drone: (drone ?? catalogs.drone[0]).id },
       adReward: typeof save.adReward?.id === "string" && Number.isSafeInteger(save.adReward.nextAt) && save.adReward.nextAt >= 0
         ? { id: save.adReward.id, nextAt: save.adReward.nextAt } : undefined,
+      audioMuted: save.audioMuted === true,
     };
   } catch {
     // A blocked or invalid local save still allows play in this tab.
@@ -86,6 +88,10 @@ export function recordWin(levelId: string) {
   if (!Number.isSafeInteger(current.coins + reward)) return 0;
   writeProgress({ ...current, coins: current.coins + reward, cleared: [...current.cleared, levelId] });
   return reward;
+}
+
+export function setAudioMuted(audioMuted: boolean) {
+  writeProgress({ ...readProgress(), audioMuted });
 }
 
 export function unlockedLevelCount(cleared: readonly string[] = readProgress().cleared) {

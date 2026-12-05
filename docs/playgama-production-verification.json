@@ -1,8 +1,45 @@
 {
   "platform": "mock",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "rewardHidden": true,
   "coins": "0",
+  "layouts": [
+    {
+      "width": 1080,
+      "height": 830,
+      "canvasFits": true,
+      "buttonsFit": true,
+      "scrolls": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "canvasFits": true,
+      "buttonsFit": true,
+      "scrolls": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "canvasFits": true,
+      "buttonsFit": true,
+      "scrolls": false
+    },
+    {
+      "width": 600,
+      "height": 600,
+      "canvasFits": true,
+      "buttonsFit": true,
+      "scrolls": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "canvasFits": true,
+      "buttonsFit": true,
+      "scrolls": false
+    }
+  ],
   "errors": [],
   "realBridgeTested": true,
   "realAdTested": false

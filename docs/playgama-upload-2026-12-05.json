@@ -1,0 +1,31 @@
+{
+  "archive": "/Users/trembachev/Documents/drawguard/releases/save-the-robot-playgama-20261205-audio.zip",
+  "applicationId": "cmxapjoev0z04il0h2v7k2yqb",
+  "buildVersion": "2026.12.05-audio",
+  "bridgeVersion": "2.5.1",
+  "createdAt": "2026-12-05T22:07:19.855130+03:00",
+  "fileCount": 37,
+  "uncompressedBytes": 31795593,
+  "archiveBytes": 27875565,
+  "sha256": "f2f918323a17664cce1333c11d85d0a06b50879dc3dff25ec8bb929f89faad73",
+  "checkedAt": "2026-12-05T22:09:48.301185+03:00",
+  "archiveId": "cmxasbl8h11kzil0h5cf8v0mw",
+  "archiveName": "save-the-robot-2026.12.05-audio",
+  "processing": "DONE",
+  "bridgeSdk": "FOUND",
+  "buildCheck": "PASSED",
+  "qaToolUrl": "https://developer.playgama.com/qa-tool/cmxasbl8h11kzil0h5cf8v0mw",
+  "supportedLanguages": [
+    "EN",
+    "RU"
+  ],
+  "qualificationAllowed": true,
+  "publiclyPublished": false,
+  "userConfirmedAudioWorks": true,
+  "moderation": {
+    "allowed": false,
+    "reason": "MODERATION_UNAVAILABLE",
+    "message": "This game cannot be submitted to moderation. Publish it to the sandbox instead"
+  },
+  "nextStep": "Ask for explicit consent to publish this archive for qualification."
+}

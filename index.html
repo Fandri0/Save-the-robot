@@ -8,43 +8,50 @@
     <script type="module" src="/src/main.ts"></script>
   </head>
   <body>
-    <main id="game-shell" class="layout" aria-label="Спаси робота">
+    <main id="game-shell" class="layout" aria-label="Спаси робота" data-i18n-aria-label="gameTitle">
       <header class="hud">
         <div class="brand">
           <span class="brand-icon" aria-hidden="true"><i></i></span>
-          <span class="brand-text">Спаси робота</span>
+          <span class="brand-text" data-i18n="gameTitle">Спаси робота</span>
         </div>
         <div class="ink">
-          <div class="ink-label"><span>Длина линии</span><span id="ink-value">100%</span></div>
-          <progress id="ink-progress" max="100" value="100" aria-label="Остаток длины линии"></progress>
+          <div class="ink-label"><span data-i18n="lineLength">Длина линии</span><span id="ink-value">100%</span></div>
+          <progress id="ink-progress" max="100" value="100" aria-label="Остаток длины линии" data-i18n-aria-label="lineRemaining"></progress>
         </div>
-        <div class="clock" aria-label="Осталось секунд">
+        <div class="clock" aria-label="Осталось секунд" data-i18n-aria-label="timeRemaining">
           <span class="clock-icon" aria-hidden="true"></span>
-          <span id="timer">10.0</span><span class="unit">с</span>
+          <span id="timer">10.0</span><span class="unit" data-i18n="second">с</span>
         </div>
       </header>
-      <section class="stage" aria-label="Игровое поле">
-        <div id="game" aria-label="Игровое поле для рисования щита"></div>
+      <section class="stage" aria-label="Игровое поле" data-i18n-aria-label="stage">
+        <div id="game" aria-label="Игровое поле для рисования щита" data-i18n-aria-label="drawingArea"></div>
         <p id="mission-brief" role="status" hidden></p>
         <div id="result" class="result" role="region" aria-labelledby="result-title" hidden>
           <div class="result-card">
             <h2 id="result-title"></h2>
             <p id="result-detail"></p>
             <p id="result-reward" class="result-reward" hidden></p>
-            <button id="next-level" class="primary" type="button" hidden>Дальше</button>
-            <button id="retry" type="button" aria-describedby="result-title result-detail"><span class="button-label">Ещё раз</span></button>
+            <button id="next-level" class="primary" type="button" data-i18n="next" hidden>Дальше</button>
+            <button id="retry" type="button" aria-describedby="result-title result-detail"><span class="button-label" data-i18n="retry">Ещё раз</span></button>
           </div>
         </div>
       </section>
       <footer class="controls">
-        <button id="levels-button" type="button" aria-haspopup="dialog" aria-controls="level-menu">Уровень <span id="level-number">1</span></button>
-        <p id="status" role="status"><span aria-hidden="true"></span><b>Нарисуй щит</b></p>
+        <button id="levels-button" type="button" aria-haspopup="dialog" aria-controls="level-menu"><span data-i18n="level">Уровень</span> <span id="level-number">1</span></button>
+        <p id="status" role="status"><span aria-hidden="true"></span><b data-i18n="ready">Нарисуй щит</b></p>
         <div class="control-buttons">
-          <button id="open-shop" type="button" aria-label="Магазин" aria-haspopup="dialog" aria-controls="shop-menu">
-            <i class="coin-icon" aria-hidden="true"></i><span>Магазин</span>
+          <button id="sound-toggle" type="button" aria-label="Выключить звук" data-i18n-aria-label="muteSound" title="Выключить звук" data-i18n-title="muteSound" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 4 5 9H2v6h3l6 5Z" fill="currentColor" stroke="none" />
+              <g class="sound-waves"><path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14" /></g>
+              <path class="sound-cross" d="m16 9 6 6m0-6-6 6" />
+            </svg>
           </button>
-          <button id="restart" type="button" aria-label="Заново"><span class="restart-icon" aria-hidden="true"></span><span class="button-label">Заново</span></button>
-          <button id="fullscreen" class="fullscreen" type="button" aria-label="На весь экран" title="На весь экран" hidden>
+          <button id="open-shop" type="button" aria-label="Магазин" data-i18n-aria-label="shop" aria-haspopup="dialog" aria-controls="shop-menu">
+            <i class="coin-icon" aria-hidden="true"></i><span data-i18n="shop">Магазин</span>
+          </button>
+          <button id="restart" type="button" aria-label="Заново" data-i18n-aria-label="restart"><span class="restart-icon" aria-hidden="true"></span><span class="button-label" data-i18n="restart">Заново</span></button>
+          <button id="fullscreen" class="fullscreen" type="button" aria-label="На весь экран" data-i18n-aria-label="fullscreen" title="На весь экран" data-i18n-title="fullscreen" hidden>
             <span aria-hidden="true"></span>
           </button>
         </div>
@@ -52,8 +59,8 @@
       <dialog id="level-menu" class="welcome level-menu" aria-labelledby="level-menu-title">
         <form method="dialog">
           <header class="level-menu-header">
-            <h2 id="level-menu-title">Выбери уровень</h2>
-            <button class="welcome-close" type="submit" aria-label="Закрыть меню уровней" autofocus>×</button>
+            <h2 id="level-menu-title" data-i18n="chooseLevel">Выбери уровень</h2>
+            <button class="welcome-close" type="submit" aria-label="Закрыть меню уровней" data-i18n-aria-label="closeLevels" autofocus>×</button>
           </header>
           <div id="level-list" class="level-list"></div>
         </form>
@@ -61,14 +68,14 @@
       <dialog id="shop-menu" class="welcome shop-menu" aria-labelledby="shop-title">
         <form method="dialog">
           <header class="shop-header">
-            <button class="welcome-close" type="submit" aria-label="Закрыть магазин">×</button>
-            <h2 id="shop-title">Магазин</h2>
-            <div class="coin-value shop-balance" role="status"><i class="coin-icon" aria-hidden="true"></i><span id="shop-coins"></span> <span>монет</span></div>
+            <button class="welcome-close" type="submit" aria-label="Закрыть магазин" data-i18n-aria-label="closeShop">×</button>
+            <h2 id="shop-title" data-i18n="shop">Магазин</h2>
+            <div class="coin-value shop-balance" role="status"><i class="coin-icon" aria-hidden="true"></i><span id="shop-coins"></span> <span data-i18n="coins">монет</span></div>
           </header>
-          <div class="shop-tabs" role="group" aria-label="Категория скинов">
-            <button id="shop-robot" type="button" aria-pressed="true">Робот</button>
-            <button id="shop-line" type="button" aria-pressed="false">Линия</button>
-            <button id="shop-drone" type="button" aria-pressed="false">Дроны</button>
+          <div class="shop-tabs" role="group" aria-label="Категория скинов" data-i18n-aria-label="skinCategory">
+            <button id="shop-robot" type="button" aria-pressed="true" data-i18n="robot">Робот</button>
+            <button id="shop-line" type="button" aria-pressed="false" data-i18n="line">Линия</button>
+            <button id="shop-drone" type="button" aria-pressed="false" data-i18n="drones">Дроны</button>
           </div>
           <div class="shop-preview" aria-hidden="true">
             <img id="shop-robot-preview" alt="" />
@@ -76,7 +83,7 @@
             <canvas id="shop-drone-preview" width="420" height="210" hidden></canvas>
           </div>
           <div class="shop-selection">
-            <div id="shop-choices" class="shop-choices" role="group" aria-label="Скины"></div>
+            <div id="shop-choices" class="shop-choices" role="group" aria-label="Скины" data-i18n-aria-label="skins"></div>
             <button id="shop-action" class="primary" type="button" aria-describedby="shop-hint"></button>
             <p id="shop-hint" class="shop-hint" role="status"></p>
           </div>
@@ -89,19 +96,19 @@
       </dialog>
       <dialog id="welcome" class="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-description">
         <form method="dialog">
-          <button class="welcome-close" type="submit" aria-label="Закрыть подсказку">×</button>
+          <button class="welcome-close" type="submit" aria-label="Закрыть подсказку" data-i18n-aria-label="closeHelp">×</button>
           <span class="brand-icon" aria-hidden="true"><i></i></span>
-          <h1 id="welcome-title">Спаси робота</h1>
-          <p id="welcome-description">Нарисуй защиту одной линией и отпусти, чтобы запустить дронов. Продержись 10 секунд.</p>
-          <button class="primary" type="submit" autofocus><span class="button-label">Играть</span></button>
+          <h1 id="welcome-title" data-i18n="gameTitle">Спаси робота</h1>
+          <p id="welcome-description" data-i18n="welcome">Нарисуй защиту одной линией и отпусти, чтобы запустить дронов. Продержись 10 секунд.</p>
+          <button class="primary" type="submit" autofocus><span class="button-label" data-i18n="play">Играть</span></button>
         </form>
       </dialog>
     </main>
     <dialog id="playgama-start-error" class="welcome" aria-labelledby="playgama-start-title">
       <form>
-        <h2 id="playgama-start-title">Не удалось загрузить игру</h2>
-        <p>Проверь подключение и попробуй ещё раз.</p>
-        <button id="playgama-start-retry" class="primary" type="button" autofocus>Повторить</button>
+        <h2 id="playgama-start-title" data-i18n="startupError">Не удалось загрузить игру</h2>
+        <p data-i18n="startupHelp">Проверь подключение и попробуй ещё раз.</p>
+        <button id="playgama-start-retry" class="primary" type="button" data-i18n="startupRetry" autofocus>Повторить</button>
       </form>
     </dialog>
   </body>

@@ -1,3 +1,5 @@
+import { text } from "./localization";
+
 type DebugPoint = { x: number; y: number };
 
 type LevelDebugControls = {
@@ -44,23 +46,23 @@ export function installLevelDebug(controls: LevelDebugControls): LevelDebug {
   panel.className = "level-debug";
   panel.open = panelOpen;
   panel.innerHTML = `
-    <summary>Отладка уровней</summary>
+    <summary>${text("debug")}</summary>
     <div class="level-debug-body">
       <form class="level-debug-row" data-level-select>
-        <label>Уровень <select aria-label="Номер уровня"></select></label>
-        <button type="submit">Открыть</button>
-        <button type="button" data-retry>Заново</button>
+        <label>${text("level")} <select aria-label="${text("debugLevelNumber")}"></select></label>
+        <button type="submit">${text("debugOpen")}</button>
+        <button type="button" data-retry>${text("restart")}</button>
       </form>
       <label class="level-debug-row level-debug-bounds">
-        <input type="checkbox" /> Показать границы
+        <input type="checkbox" /> ${text("debugBounds")}
       </label>
-      <label class="level-debug-path">Координаты линии (JSON)
+      <label class="level-debug-path">${text("debugCoordinates")}
         <textarea rows="4" spellcheck="false"></textarea>
       </label>
       <div class="level-debug-row">
-        <button type="button" data-replay>Воспроизвести</button>
-        <button type="button" data-copy>Копировать</button>
-        <button type="button" data-paste>Вставить</button>
+        <button type="button" data-replay>${text("debugReplay")}</button>
+        <button type="button" data-copy>${text("debugCopy")}</button>
+        <button type="button" data-paste>${text("debugPaste")}</button>
       </div>
       <p role="status"></p>
     </div>
@@ -137,12 +139,12 @@ export function installLevelDebug(controls: LevelDebugControls): LevelDebug {
     try {
       path = JSON.parse(editor.value);
     } catch {
-      status.textContent = "Проверьте синтаксис JSON.";
+      status.textContent = text("debugInvalidJson");
       return;
     }
     const points = Array.isArray(path) ? (path as unknown[]).map(parsePoint) : [];
     if (points.length === 0 || points.some((point) => point === null)) {
-      status.textContent = "Введите массив точек с числовыми координатами x и y.";
+      status.textContent = text("debugInvalidPoints");
       return;
     }
     status.textContent = "";
@@ -152,12 +154,12 @@ export function installLevelDebug(controls: LevelDebugControls): LevelDebug {
   panel.querySelector("[data-copy]")!.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(editor.value);
-      status.textContent = "JSON скопирован.";
+      status.textContent = text("debugCopied");
     } catch {
       if (!panel.isConnected) return;
       editor.focus();
       editor.select();
-      status.textContent = "Текст выделен. Скопируйте его вручную.";
+      status.textContent = text("debugCopyManually");
     }
   });
   panel.querySelector("[data-paste]")!.addEventListener("click", async () => {
@@ -165,12 +167,12 @@ export function installLevelDebug(controls: LevelDebugControls): LevelDebug {
       const copied = await navigator.clipboard.readText();
       if (!panel.isConnected) return;
       editor.value = draft = copied;
-      status.textContent = "JSON вставлен.";
+      status.textContent = text("debugPasted");
     } catch {
       if (!panel.isConnected) return;
       editor.focus();
       editor.select();
-      status.textContent = "Вставьте текст в поле JSON вручную.";
+      status.textContent = text("debugPasteManually");
     }
   });
 
@@ -179,7 +181,7 @@ export function installLevelDebug(controls: LevelDebugControls): LevelDebug {
   return {
     record(path) {
       editor.value = draft = JSON.stringify(path.map(({ x, y }) => ({ x, y })));
-      status.textContent = "Линия записана.";
+      status.textContent = text("debugRecorded");
     },
     dispose() {
       panelOpen = panel.open;

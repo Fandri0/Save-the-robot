@@ -3,6 +3,7 @@ import { canvasBrush, paintLine } from "./line-art";
 import { drawDronePreview } from "./art";
 import { economy } from "./economy";
 import { LEVELS_PER_LOCATION, locationForLevel } from "./locations";
+import { formatBalance, levelText, localizeShell, locationName, skinName, text } from "./localization";
 import { buySkin, equipSkin, isOwned, isLevelUnlocked, readProgress } from "./progress";
 import { isAdActive, rewardStatus, watchLevelTransition, watchRewarded } from "./rewarded";
 import { catalogs, type LineSkin, type SkinCategory } from "./skins";
@@ -20,11 +21,13 @@ export function setupGameShell() {
   const welcome = element<HTMLDialogElement>("welcome");
   const shell = element("game-shell");
   const fullscreen = element<HTMLButtonElement>("fullscreen");
+  localizeShell();
+  shell.hidden = false;
 
   if (document.fullscreenEnabled && shell.requestFullscreen) {
     fullscreen.hidden = false;
     document.addEventListener("fullscreenchange", () => {
-      const label = document.fullscreenElement === shell ? "Выйти из полноэкранного режима" : "На весь экран";
+      const label = text(document.fullscreenElement === shell ? "exitFullscreen" : "fullscreen");
       fullscreen.setAttribute("aria-label", label);
       fullscreen.title = label;
     });
@@ -67,8 +70,8 @@ export class GameUI {
     const hasRig = Boolean(level.pins?.length || filled.length);
     panel.hidden = !hasRig || (!ready && filled.length === 0);
     if (panel.hidden) return;
-    const counter = filled.length ? `Цели ${filled.filter(Boolean).length}/${filled.length}` : "";
-    panel.textContent = ready ? [level.description, counter].filter(Boolean).join(" · ") : counter;
+    const counter = filled.length ? text("goals", { filled: filled.filter(Boolean).length, total: filled.length }) : "";
+    panel.textContent = ready ? [levelText(level).description, counter].filter(Boolean).join(" · ") : counter;
   }
 
   bindControls(current: number, selectLevel: (index: number) => void, pause: () => void, refreshSkins: () => void) {
@@ -93,8 +96,9 @@ export class GameUI {
       const { cleared } = readProgress();
       for (const [index, button] of Array.from(levelList.querySelectorAll<HTMLButtonElement>(".level-choice")).entries()) {
         button.disabled = !isLevelUnlocked(index, cleared);
-        button.querySelector("small")!.textContent = button.disabled ? `Пройди уровень ${index}` : levels[index].description;
-        button.title = button.disabled ? `Откроется после уровня ${index}` : levels[index].name;
+        const { name, description } = levelText(levels[index]);
+        button.querySelector("small")!.textContent = button.disabled ? text("clearLevel", { level: index }) : description;
+        button.title = button.disabled ? text("lockedLevel", { level: index }) : name;
       }
       for (const marker of levelList.querySelectorAll<HTMLElement>(".level-cleared")) {
         marker.hidden = !cleared.includes(marker.dataset.levelId!);
@@ -104,7 +108,8 @@ export class GameUI {
     };
     element("level-number").textContent = String(current + 1);
     element("game-shell").dataset.location = locationForLevel(current).id;
-    const choices = levels.map(({id, name, description}, index) => {
+    const choices = levels.map((level, index) => {
+      const { name, description } = levelText(level);
       const button = document.createElement("button");
       button.type = "button";
       button.className = "level-choice";
@@ -122,16 +127,17 @@ export class GameUI {
         button.setAttribute("aria-current", "true");
         const label = document.createElement("span");
         label.className = "level-current";
-        label.textContent = "Текущий";
+        label.textContent = text("currentLevel");
         heading.append(label);
       }
       const hint = document.createElement("small");
-      hint.textContent = button.disabled ? `Пройди уровень ${index}` : description;
+      hint.textContent = button.disabled ? text("clearLevel", { level: index }) : description;
       copy.append(heading, hint);
       const cleared = document.createElement("span");
       cleared.className = "level-cleared";
-      cleared.dataset.levelId = id;
-      cleared.innerHTML = '<span aria-hidden="true">✓</span><span class="sr-only">Пройден</span>';
+      cleared.dataset.levelId = level.id;
+      cleared.innerHTML = '<span aria-hidden="true">✓</span><span class="sr-only"></span>';
+      cleared.querySelector(".sr-only")!.textContent = text("cleared");
       cleared.hidden = true;
       button.append(number, copy, cleared);
       button.addEventListener("click", () => {
@@ -147,7 +153,7 @@ export class GameUI {
       group.className = "level-group";
       const title = document.createElement("h3");
       title.id = `level-group-${start}`;
-      title.textContent = locationForLevel(start).name;
+      title.textContent = locationName(locationForLevel(start));
       group.setAttribute("aria-labelledby", title.id);
       group.append(title, ...choices.slice(start, start + LEVELS_PER_LOCATION));
       levelList.append(group);
@@ -179,27 +185,20 @@ export class GameUI {
   }
 
   showPhase(phase: Phase, detail = "", reward = 0, hasNext = false) {
-    const messages = {
-      ready: "Нарисуй щит",
-      drawing: "Отпусти, чтобы запустить атаку",
-      attack: "Рой атакует",
-      won: "Робот спасён",
-      lost: "Защита прорвана",
-    };
     this.status.dataset.state = phase;
     const finished = phase === "won" || phase === "lost";
     if (finished) element("mission-brief").hidden = true;
-    const status = finished ? "" : detail || messages[phase];
+    const status = finished ? "" : detail || text(phase);
     if (this.statusText.textContent !== status) this.statusText.textContent = status;
     this.status.hidden = finished;
     this.result.hidden = !finished;
     if (!finished) return;
 
     this.result.dataset.state = phase;
-    this.resultTitle.textContent = messages[phase];
+    this.resultTitle.textContent = text(phase);
     this.resultDetail.textContent = detail;
     this.resultReward.hidden = reward === 0;
-    this.resultReward.textContent = reward ? `+${reward} монет` : "";
+    this.resultReward.textContent = reward ? text("coinReward", { coins: formatBalance(reward) }) : "";
     this.nextLevel.hidden = phase !== "won" || !hasNext;
     (this.nextLevel.hidden ? this.retry : this.nextLevel).focus({ preventScroll: true });
   }
@@ -234,7 +233,8 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
   let rewardMessage = "";
   let requestingReward = false;
 
-  rewardButton.textContent = `Реклама · +${economy.rewardedCoins} монет`;
+  const rewardAmount = { coins: formatBalance(economy.rewardedCoins) };
+  rewardButton.textContent = text("watchAd", rewardAmount);
 
   const renderRewards = () => {
     const { available, busy, remainingMs } = rewardStatus();
@@ -243,8 +243,9 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
     close.disabled = waiting;
     rewardButton.disabled = !available || waiting || remainingMs > 0;
     const seconds = Math.ceil(remainingMs / 1000);
-    const timer = seconds > 0 ? `Следующий просмотр через ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}` : "";
-    const feedback = waiting ? "Открываем рекламу…" : rewardMessage;
+    const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+    const timer = seconds > 0 ? text("nextAd", { time }) : "";
+    const feedback = waiting ? text("openingAd") : rewardMessage;
     if (rewardTimer.textContent !== timer) rewardTimer.textContent = timer;
     if (rewardFeedback.textContent !== feedback) rewardFeedback.textContent = feedback;
   };
@@ -269,7 +270,7 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
   const render = () => {
     const save = readProgress();
     const skin = catalogs[category][selection];
-    element("shop-coins").textContent = save.coins.toLocaleString("ru-RU");
+    element("shop-coins").textContent = formatBalance(save.coins);
     for (const tab of tabs) tab.button.setAttribute("aria-pressed", String(category === tab.item));
     robotPreview.hidden = category !== "robot";
     linePreview.hidden = category !== "line";
@@ -286,10 +287,10 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
     const owned = isOwned(save, skin);
     const missing = Math.max(0, skin.price - save.coins);
     action.disabled = equipped || (!owned && missing > 0);
-    const equippedLabel = { robot: "Надет", line: "Выбрана", drone: "Выбран" };
-    action.textContent = equipped ? equippedLabel[category]
-      : owned ? (category === "robot" ? "Надеть" : "Выбрать") : `Купить за ${skin.price}`;
-    element("shop-hint").textContent = !owned && missing > 0 ? `Не хватает ${missing} монет` : "";
+    const equippedLabel = { robot: "robotEquipped", line: "lineEquipped", drone: "droneEquipped" } as const;
+    action.textContent = equipped ? text(equippedLabel[category])
+      : owned ? text(category === "robot" ? "equip" : "select") : text("buy", { coins: formatBalance(skin.price) });
+    element("shop-hint").textContent = !owned && missing > 0 ? text("coinsMissing", { coins: formatBalance(missing) }) : "";
   };
 
   const showCategory = (value: SkinCategory) => {
@@ -299,10 +300,10 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
     choices.replaceChildren(...catalogs[value].map((skin, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = skin.name;
+      button.textContent = skinName(skin);
       if ("festive" in skin) {
         button.dataset.festive = "";
-        button.title = "Новогодний скин";
+        button.title = text("festiveSkin");
       }
       button.addEventListener("click", () => { selection = index; render(); });
       return button;
@@ -341,12 +342,12 @@ function bindShop(dialog: HTMLDialogElement, pause: () => void, onChange: () => 
     if (listeners.signal.aborted) return;
     if (outcome === "rewarded") onChange();
     const messages = {
-      rewarded: `Начислено ${economy.rewardedCoins} монет`,
-      closed: "Просмотр не засчитан",
-      error: "Реклама временно недоступна",
-      unavailable: "Реклама временно недоступна",
+      rewarded: text("adRewarded", rewardAmount),
+      closed: text("adClosed"),
+      error: text("adUnavailable"),
+      unavailable: text("adUnavailable"),
       cooldown: "",
-      busy: "Реклама уже открывается",
+      busy: text("adBusy"),
     };
     rewardMessage = messages[outcome];
     render();

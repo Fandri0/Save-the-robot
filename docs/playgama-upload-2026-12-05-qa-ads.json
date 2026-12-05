@@ -1,0 +1,24 @@
+{
+  "applicationId": "cmxapjoev0z04il0h2v7k2yqb",
+  "buildVersion": "2026.12.05-qa-ads",
+  "archiveId": "cmxasr91111zmil0hdpiwibka",
+  "archiveName": "save-the-robot-2026.12.05-qa-ads",
+  "processing": "DONE",
+  "bridgeSdk": "FOUND",
+  "buildCheck": "PASSED",
+  "analysis": {
+    "bridgeVersion": "2.5.1",
+    "bridgeEngine": "javascript"
+  },
+  "qaToolUrl": "https://developer.playgama.com/qa-tool/cmxasr91111zmil0hdpiwibka",
+  "userAuthorizedUpload": true,
+  "publiclyPublished": false,
+  "tests": {
+    "adapter": "8/8 pass",
+    "normalBuild": "pass",
+    "playgamaBuild": "pass",
+    "archiveIntegrity": "pass",
+    "browser": "Unavailable: browser access host unavailable",
+    "realAdTested": false
+  }
+}

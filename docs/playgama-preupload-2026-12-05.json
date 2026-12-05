@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-05",
+  "applicationId": "cmxapjoev0z04il0h2v7k2yqb",
+  "buildVersion": "2026.12.05-audio",
+  "bridgeVersion": "2.5.1",
+  "requirementsUrl": "https://wiki.playgama.com/playgama/game-requirements.md",
+  "unavailable": [],
+  "partnerPlatforms": "No partner distribution selected in the draft; partner-only rules not applicable to this upload.",
+  "evidence": [
+    "docs/audio-verification.json",
+    "docs/playgama-sdk-verification.json",
+    "docs/playgama-production-verification.json",
+    "docs/campaign-verification.json",
+    "public/audio/CREDITS.txt"
+  ],
+  "remainingUnverifiedNumbers": [
+    "1.4.1",
+    "1.7.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6",
+    "2.1.7",
+    "2.2.5",
+    "4.2.1",
+    "4.2.2",
+    "4.3.1"
+  ],
+  "telemetry": "Bridge gameVersion set before initialize. Product progression events and performance_sample instrumentation are not included in this upload; this does not block publication according to the telemetry guide.",
+  "rules": [
+    {
+      "id": "1.1.1",
+      "requirement": "The game integrates the current version of the Playgama Bridge SDK.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.1.2",
+      "requirement": "Every step listed in [Required steps](https://wiki.playgama.com/playgama/bridge-sdk/api.md#required-steps) of the SDK documentation is done.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.1.3",
+      "requirement": "Every feature declared in the publication request is in the game, is easy for the player to find, and works wherever the platform supports it: leaderboards through the Bridge [leaderboards module](https://wiki.playgama.com/playgama/bridge-sdk/api/leaderboards.md), in-app purchases through the [payments module](https://wiki.playgama.com/playgama/bridge-sdk/api/payments.md), multiplayer. A feature the game does not have is not declared.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.2.1",
+      "requirement": "Registration or authorization on external services is not required for launching and using the game.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.2.2",
+      "requirement": "The game never forces or automatically prompts the player to sign in at launch.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.2.3",
+      "requirement": "If sign-in is implemented, it works, and a failed or stuck sign-in never keeps the player out of the game.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "1.2.4",
+      "requirement": "The game does not include external analytics systems such as Google Analytics (GA4) or similar — requests to them may be blocked. To collect game analytics, use the built-in [Bridge analytics module](https://wiki.playgama.com/playgama/bridge-sdk/api/analytics.md).",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.2.5",
+      "requirement": "The game loads no external resources: everything it needs ships inside the archive.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.2.6",
+      "requirement": "Links to social networks or third-party websites are shown only when [`platform.isExternalLinksAllowed`](https://wiki.playgama.com/playgama/bridge-sdk/api/platform.md#is-external-links-allowed) is `true`; otherwise the game hides them.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "1.2.7",
+      "requirement": "The game does not include any technical means of limiting its operation due to the URL it is opened from.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.3.1",
+      "requirement": "The total size of all game files does not exceed 300 MB when uploaded as an archive.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.3.2",
+      "requirement": "An `index.html` file is added to the root of the archive. File and folder names use only Latin characters.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.3.3",
+      "requirement": "The game peaks below 2 GB of memory while it starts. The automatic build check refuses an archive that goes above it.",
+      "status": "server_check_passed",
+      "evidence": "Playgama automatic build check PASSED for archive cmxasbl8h11kzil0h5cf8v0mw; no startup memory refusal."
+    },
+    {
+      "id": "1.4.1",
+      "requirement": "The game runs in full-screen mode during gameplay or startup.",
+      "status": "partially_verified",
+      "evidence": "Viewport fills available space locally; real mobile fullscreen in the platform harness still needs device verification."
+    },
+    {
+      "id": "1.4.2",
+      "requirement": "If data entry is possible (e.g., player nickname or document name), the keyboard automatically appears when clicking on the input field.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "1.4.3",
+      "requirement": "If the game only supports one orientation, the corresponding value must be selected when filling out the draft. In the opposite orientation, a special placeholder for rotating the device will be displayed.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.4.4",
+      "requirement": "The game is fully controlled by gestures, and touch controls respond reliably. Control mechanics can be supplemented by using the mobile device's accelerometer.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.4.5",
+      "requirement": "A long press on the game field does not select text, open the browser context menu or show the iOS magnifier.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.4.6",
+      "requirement": "The game shows no WebGL or engine warning when it starts, such as a message that the build is not supported on mobile devices.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.4.7",
+      "requirement": "On mobile devices the game shows no keyboard or mouse hints, such as \"Press Space\", \"WASD to move\" or key labels on buttons: tutorials, buttons and tips name touch actions instead.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.5.1",
+      "requirement": "The game is fully controlled by keyboard and/or mouse.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.5.2",
+      "requirement": "The game does not use the Esc key: the browser reserves it for exiting full screen.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.5.3",
+      "requirement": "If the game also supports mobile devices, both control schemes work.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.5.4",
+      "requirement": "On desktop devices the game shows no on-screen touch controls, such as a virtual joystick or touch buttons for movement and actions: the player uses the keyboard and mouse. The control scheme follows [`device.type`](https://wiki.playgama.com/playgama/bridge-sdk/api/device.md#device-type), not the screen width: a tablet in landscape still gets touch controls.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.5.5",
+      "requirement": "If the game captures the mouse cursor (pointer lock), it releases it on every pause, menu, end screen and ad, and the player captures it again with a click on the game field. When the browser releases the cursor because the player pressed Esc, the game pauses.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "1.6.1",
+      "requirement": "The game adapts to the screen on every device: at any size, aspect ratio and orientation it supports, it fills the available area (excluding sticky banners), and visual elements do not deform or stretch disproportionately.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.2",
+      "requirement": "The active field scale does not exceed the screen boundaries, and elements are not cut off.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.3",
+      "requirement": "There is no browser page scrolling (browser window system scrollbar). However, it is allowed to implement custom content scrolling within the game.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.4",
+      "requirement": "Internal elements and texts do not overlap or cover other elements at any screen size, aspect ratio and orientation the game supports, the smallest phone screens included.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.5",
+      "requirement": "All pop-up windows have a cross or button to close them.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.6",
+      "requirement": "It is possible to control the game with one hand and remain on the main scene without additional scrolling or swiping. Internal game field movements are allowed in strategies, role-playing games, and other genres with large game fields.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.7",
+      "requirement": "Text stays readable at every screen size.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.6.8",
+      "requirement": "In a square (1:1) window the game still fills the area, with no empty bars and no overlapping or clipped elements.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.7.1",
+      "requirement": "There are no technical messages, errors, or crashes, freezing after some time of use, or during certain user actions, such as screen rotation, long press on the game field, gestures and swipes, minimizing the browser, opening ads, browsing history transitions, and other interactions.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.7.2",
+      "requirement": "The game can be played through: levels can be completed, and nothing gets stuck anywhere.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "1.7.3",
+      "requirement": "The game runs correctly in the current versions of Google Chrome, Mozilla Firefox, Opera, Safari and Edge, on Windows, macOS, Android and iOS.",
+      "status": "partially_verified",
+      "evidence": "Chrome on macOS and touch emulation tested. Physical Android/iOS and the complete Firefox/Safari/Edge/Opera/Windows matrix were not tested."
+    },
+    {
+      "id": "1.8.1",
+      "requirement": "The system video player called by the game does not appear in any browser.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "1.8.2",
+      "requirement": "Video files are embedded in the archive, and the player cannot leave the game through the video player interface. Videos through the YouTube player or similar embedded players are not accepted.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.1.1",
+      "requirement": "No ads from third-party advertisers, including static ad images and text. Ads are displayed only through the Playgama Bridge.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.1.2",
+      "requirement": "The game shows [interstitial ads](https://wiki.playgama.com/playgama/bridge-sdk/api/advertisement/interstitial.md).",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.1.3",
+      "requirement": "Ads are shown during logical pauses — between levels, after the game ends, after pressing pause — and never interrupt active gameplay.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.1.4",
+      "requirement": "Ad blocks do not appear under the player's finger or cursor on top of an element the player wants to click on or get information from.",
+      "status": "partially_verified",
+      "evidence": "Real ad UI must be checked in the platform harness; local mock events only."
+    },
+    {
+      "id": "2.1.5",
+      "requirement": "All ad blocks have an orientation matching the game's orientation.",
+      "status": "partially_verified",
+      "evidence": "Real ad orientation must be checked in the platform harness."
+    },
+    {
+      "id": "2.1.6",
+      "requirement": "When showing full-screen ads (interstitial or rewarded video), the game sound and gameplay are paused. After the ad, the game continues where it was.",
+      "status": "partially_verified",
+      "evidence": "Pause/audio behavior passed mocked platform/ad events; real ad delivery remains unverified."
+    },
+    {
+      "id": "2.1.7",
+      "requirement": "If an ad fails to load or ads are unavailable, the game continues normally.",
+      "status": "partially_verified",
+      "evidence": "Unavailable/mock and error callbacks verified locally; real ad provider failures remain unverified."
+    },
+    {
+      "id": "2.2.1",
+      "requirement": "Rewarded ads are opt-in: the player starts one with a button whose text clearly says that an ad will be shown and what the reward is.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.2.2",
+      "requirement": "The player can always decline the offer and continue playing.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.2.3",
+      "requirement": "The reward is an additional bonus and does not affect the ability to continue the gameplay. Allowed rewards include boosters, additional actions, hints, a level skip, bonus levels, a doubled level reward, and a revive at most once per attempt.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.2.4",
+      "requirement": "A rewarded ad that helps the player recover from a failure — an extra life, a revive, a continue, extra moves or extra time — is offered at most once per attempt, never after every failure.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.2.5",
+      "requirement": "The reward is granted only for a rewarded ad watched to the end, and it matches what the button promised. If the ad is cancelled or fails, the reward is not granted and the game stays playable.",
+      "status": "partially_verified",
+      "evidence": "Duplicate reward, cancellation and failure tested with mocked SDK. Real rewarded ad remains unverified."
+    },
+    {
+      "id": "2.3.1",
+      "requirement": "Only Bridge banners are used: [sticky banners](https://wiki.playgama.com/playgama/bridge-sdk/api/advertisement/banner.md) and [advanced banners](https://wiki.playgama.com/playgama/bridge-sdk/api/advertisement/advanced-banners.md). Custom RTB banners and full-screen banners are prohibited.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.3.2",
+      "requirement": "Banners never cover interactive game elements.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.1",
+      "requirement": "Payments are made only through the Playgama Bridge [payments module](https://wiki.playgama.com/playgama/bridge-sdk/api/payments.md). There are no microtransactions or any other external purchases.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.2",
+      "requirement": "Prices are shown in the platform's currency, as the product catalog provides them.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.3",
+      "requirement": "A purchased item is granted only after a successful purchase. Nothing is granted when the purchase is cancelled or fails.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.4",
+      "requirement": "A consumable purchase is consumed right after its item is granted.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.5",
+      "requirement": "At startup, the game checks for purchases that were paid but not processed — for example, when the game was closed during a purchase — grants their items and consumes the consumable ones.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.4.6",
+      "requirement": "Permanent purchases are restored at every launch and cannot be bought twice.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "2.5.1",
+      "requirement": "There are no winnings or withdrawals of real money and prizes that are not internal values, such as physical prizes, subscriptions, external content, cash equivalents of prizes, etc.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "2.5.2",
+      "requirement": "The game is not an online store, gambling game, or online lottery.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.1",
+      "requirement": "The game fits one of the following criteria:",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.1.1",
+      "requirement": "It has game progress.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.1.2",
+      "requirement": "It includes interaction and engagement mechanics (controlling a car or character, dressing up characters, assembling objects from parts or recipes, dealing or flipping cards, word and number games, collecting game resources).",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.1.3",
+      "requirement": "It has a plot (progressive unfolding of game events, choosing certain actions and getting storyline results).",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.2",
+      "requirement": "The game has increasing difficulty and a clear storyline or setting.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.1.3",
+      "requirement": "The game teaches its controls and goal through a tutorial or onboarding rather than a wall of text.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.2.1",
+      "requirement": "Progress is saved and loaded only through the Bridge [storage module](https://wiki.playgama.com/playgama/bridge-sdk/api/storage.md). The game never uses `localStorage`, `sessionStorage`, IndexedDB, cookies or an engine's own save system (such as `PlayerPrefs` in Unity), and makes no other writes that bypass the Bridge.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.2.2",
+      "requirement": "The game saves progress if the game mechanics involve progressing through the story or levels. If it's an endless game or a high-score game, it saves the best score.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.2.3",
+      "requirement": "Progress survives a page reload, a device rotation and an ad.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.3.1",
+      "requirement": "The game cannot be completely silent: it has background music and sound effects for actions and the interface.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.3.2",
+      "requirement": "The sound is of good quality: recorded or produced with audio tools and shipped as compressed audio files (ogg or mp3). Sound synthesized in code, such as procedural Web Audio tones generated by an AI coding agent, is not accepted.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.3.3",
+      "requirement": "A mute button is implemented in the game.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.3.4",
+      "requirement": "The game integrates the Bridge audio and pause state: at startup it checks [`platform.isAudioEnabled`](https://wiki.playgama.com/playgama/bridge-sdk/api/platform.md#is-audio-enabled) and stays muted if it is `false`, and it handles the audio and pause state events for the rest of the session. When the platform mutes the game, it stays silent, including after the page is reloaded.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.3.5",
+      "requirement": "When the game page is minimized or hidden on desktop and mobile devices, the sound stops playing. When the player returns, the game resumes correctly without losing progress.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.4.1",
+      "requirement": "English localization is required: English is the default and the fallback language.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.4.2",
+      "requirement": "The player's language is taken only from the Bridge, [`platform.language`](https://wiki.playgama.com/playgama/bridge-sdk/api/platform.md#language) — never from the browser, the operating system or the player's location. If the game supports that language, it starts in it.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.4.3",
+      "requirement": "All text in the game is translated into every language declared in the publication request.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "3.4.4",
+      "requirement": "If the game has a language selector, the player can find and use it without knowing the current language: languages are indicated by country flag icons or the language names in their own languages (e.g., English, Español), and the menus leading to it use universal icons (e.g., gear for settings, globe for localization).",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "3.5.1",
+      "requirement": "The game title shown in the game matches the title in the publication request.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.1",
+      "requirement": "Realistic scenes depicting violence and/or abuse towards people, children or animals.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.2",
+      "requirement": "Images or references to politics, political situations, political figures, internal or international conflicts, wars.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.3",
+      "requirement": "Images or references to religion, religious figures, or religious attributes.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.4",
+      "requirement": "Predictions or forecasts regarding the player's life and health, including disease predictions, and predictions of the date, time, or circumstances of death.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.5",
+      "requirement": "Erotic or pornographic materials, depictions of objects imitating genitalia, and references to sexual acts.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.6",
+      "requirement": "Materials insulting individuals or groups based on gender, nationality, or religion; incitement of racial, religious or ethnic hatred or enmity; promotion of fascism or the ideology of racial superiority.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.7",
+      "requirement": "Obscene language, vulgar expressions, and phrases.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.8",
+      "requirement": "Descriptions of means and methods of suicide, as well as any incitement to commit it.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.9",
+      "requirement": "Information that misleads users or abuses their trust to lead them to illegal actions, promotes or endorses criminal activity, or gives advice or instructions for committing crimes.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.10",
+      "requirement": "Extremist materials, and anything else that violates the rights and interests of citizens and legal entities or the laws of other countries.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.11",
+      "requirement": "Gambling, simulated casino games with in-game purchases (including purchases of virtual chips or credits, even if they cannot be cashed out), and simulations of trading financial assets (including stocks, forex, and cryptocurrencies).",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.1.12",
+      "requirement": "Obscene words in text that players write for other players to see, such as chat messages and nicknames: the game filters them in every language it supports, and the player cannot turn the filter off.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "4.2.1",
+      "requirement": "All materials are copyrighted by the creator and are submitted for moderation by the creator or another person authorized to distribute them.",
+      "status": "partially_verified",
+      "evidence": "Source provenance reviewed; CC0 audio credits retained. Third-party rights ownership is not independently audited."
+    },
+    {
+      "id": "4.2.2",
+      "requirement": "The game is not a complete or partial copy of another game in the catalog and does not duplicate another game by the same developer. If the published game is a continuation or another part of one of the games, it is accepted as a separate game only if the graphics and mechanics are completely redesigned. In other cases, the previous game should be updated with new content.",
+      "status": "partially_verified",
+      "evidence": "Original campaign/mechanics reviewed locally. Full Playgama catalog comparison not performed."
+    },
+    {
+      "id": "4.2.3",
+      "requirement": "The game uses no one else's copyrighted material: names, brand logos, music, or characters from other games and movies (Brawl Stars, Sprunki, Squid Game, etc.) — neither in the title nor in the gameplay.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.2.4",
+      "requirement": "The game does not pretend to be an official product of an external application or brand.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.2.5",
+      "requirement": "The game does not use unrelated brands to attract an audience.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.3.1",
+      "requirement": "[Games can use AI-generated assets, but they shouldn't be built entirely from them. Platforms will reject low-quality titles constructed wholly with generative AI that bring nothing fresh to the player experience.](#user-content-fn-1)[^1]",
+      "status": "partially_verified",
+      "evidence": "Original geometry/UI and generated environment art present; final quality/originality assessment belongs to moderation."
+    },
+    {
+      "id": "4.3.2",
+      "requirement": "The interface is designed for this game: it does not use emoji in place of icons and does not look like a default generated template.",
+      "status": "reviewed",
+      "evidence": "Source, current build and available browser/campaign verification reports reviewed; not a moderation approval."
+    },
+    {
+      "id": "4.4.1",
+      "requirement": "If the game handles user data, explicit permission from the user is required for actions involving their data. A \"Privacy Policy\" and \"License Agreement\" can be added to the game in text form.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    },
+    {
+      "id": "5.1.1",
+      "requirement": "Decompression Fallback is enabled in the WebGL build settings.",
+      "status": "not_applicable",
+      "evidence": "Feature absent or engine/platform condition does not apply."
+    }
+  ]
+}

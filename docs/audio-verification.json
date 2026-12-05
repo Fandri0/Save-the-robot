@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Music starts after interaction, stays quiet and actually loops",
+    "Mute button silences playback and preference survives reload",
+    "Platform audio, platform pause and user mute remain independent",
+    "Mouse drawing, drone buzz and menu pause follow gameplay",
+    "Hidden page pauses audio; returning resumes it",
+    "A real winning attempt plays shield, launch, impact and victory cues",
+    "Restart keeps a single music track and cleans up old effects",
+    "Touch drawing works; defeat stops the swarm and plays explosion and defeat cues",
+    "Audio preference is saved and restored through Bridge without localStorage writes"
+  ],
+  "errors": [],
+  "subjectiveListeningTested": false
+}

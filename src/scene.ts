@@ -1,4 +1,5 @@
 import Phaser from "phaser";
+import { GameAudio, preloadAudio } from "./audio";
 import { applyRobotSkin, drawBench, drawCoolant, drawDrone, drawEnergyPit, drawGuide, drawLauncher, drawLoad, drawStroke, drawWind, RENDER_SCALE } from "./art";
 import { FlightMap } from "./flight";
 import { isAdActive, markGameReady, reportGameLoading } from "./rewarded";
@@ -8,6 +9,7 @@ import { drawApparatus, drawInterlock, drawJet, drawTrack } from "./apparatus-ar
 import { DRONE_RADIUS, HEIGHT, MAX_INK, ROBOT_CHAMFER, ROBOT_HEIGHT, ROBOT_WIDTH, ROUND_MS, WIDTH, launchDirection, levels, robotStarts, type Launch, type Platform, type Point } from "./level";
 import { locations, locationForLevel } from "./locations";
 import { installLevelDebug } from "./level-debug";
+import { text } from "./localization";
 import { buildShield, canStartStroke, collisionCategory as category, drawingObstacles, Stroke, type Shield } from "./physics";
 import { isLevelUnlocked, readProgress, recordWin, unlockedLevelCount } from "./progress";
 import { droneSkins, lineSkins, robotSkins, robotTextureKey, type DroneSkin, type LineSkin } from "./skins";
@@ -56,6 +58,9 @@ export class LabScene extends Phaser.Scene {
   private shieldArt!: Phaser.GameObjects.Graphics;
   private impactArt!: Phaser.GameObjects.Graphics;
   private ui!: GameUI;
+  private readyScheduled = false;
+  private audio!: GameAudio;
+  private drawingSoundUntil = 0;
   private lineSkin: LineSkin = lineSkins[0];
   private droneSkin: DroneSkin = droneSkins[0];
   private lastSkinFrame = -1;
@@ -80,6 +85,7 @@ export class LabScene extends Phaser.Scene {
   }
 
   preload() {
+    preloadAudio(this);
     if (import.meta.env.MODE === "playgama") {
       this.load.on(Phaser.Loader.Events.PROGRESS, reportGameLoading);
       this.load.once(Phaser.Loader.Events.COMPLETE, () => {
@@ -111,6 +117,8 @@ export class LabScene extends Phaser.Scene {
     this.impacts = [];
     this.nextFlightMap = 0;
     this.lastSkinFrame = -1;
+    this.drawingSoundUntil = 0;
+    this.audio = new GameAudio(this);
 
     const location = locationForLevel(this.levelIndex);
     this.cameras.main.setBackgroundColor(location.backgroundColor);
@@ -205,6 +213,7 @@ export class LabScene extends Phaser.Scene {
     this.matter.world.on("collisionstart", this.onCollision, this);
 
     const canvas = this.game.canvas;
+    canvas.setAttribute("aria-label", text("drawingArea"));
     canvas.addEventListener("pointerdown", this.onDown);
     window.addEventListener("pointermove", this.onMove);
     window.addEventListener("pointerup", this.onUp);
@@ -231,6 +240,7 @@ export class LabScene extends Phaser.Scene {
       });
     }
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.audio.destroy();
       this.clearPointer();
       canvas.removeEventListener("pointerdown", this.onDown);
       window.removeEventListener("pointermove", this.onMove);
@@ -246,7 +256,10 @@ export class LabScene extends Phaser.Scene {
     this.renderActors();
     this.drawRig(true);
     if (this.pendingReplay) this.replayStroke(this.pendingReplay);
-    markGameReady();
+    if (!this.readyScheduled) {
+      this.readyScheduled = true;
+      this.game.events.once(Phaser.Core.Events.POST_RENDER, markGameReady);
+    }
   }
 
   private refreshSkins() {
@@ -281,7 +294,7 @@ export class LabScene extends Phaser.Scene {
 
   private beginStroke(start: Point) {
     if (!canStartStroke(start, this.obstacles)) {
-      this.ui.showPhase("ready", "Начни линию на свободном месте");
+      this.ui.showPhase("ready", text("startLine"));
       return false;
     }
     this.stroke = new Stroke(start, this.obstacles, this.level.inkLimit);
@@ -295,8 +308,10 @@ export class LabScene extends Phaser.Scene {
     if (event.pointerId !== this.pointerId || !this.stroke) return;
     if (isAdActive()) return this.cancelStroke();
     const samples = event.getCoalescedEvents?.() ?? [];
+    const used = this.stroke.used;
     for (const sample of samples.length ? samples : [event]) this.stroke.add(this.pointAt(sample));
-    this.ui.showPhase("drawing", this.stroke.blocked ? "Обведи препятствие" : "");
+    if (this.stroke.used > used) this.drawingSoundUntil = performance.now() + 120;
+    this.ui.showPhase("drawing", this.stroke.blocked ? text("goAround") : "");
     this.redrawPreview();
   };
 
@@ -311,7 +326,7 @@ export class LabScene extends Phaser.Scene {
 
   private replayStroke(path: readonly Point[]) {
     if (path.length < 2 || path.some(({ x, y }) => x < 0 || x > WIDTH || y < 0 || y > HEIGHT)) {
-      this.ui.showPhase("ready", "Линия должна содержать хотя бы две точки внутри поля");
+      this.ui.showPhase("ready", text("twoPoints"));
       return;
     }
     if (!this.beginStroke(path[0]) || !this.stroke) return;
@@ -324,13 +339,13 @@ export class LabScene extends Phaser.Scene {
     this.stroke = null;
 
     if (stroke.used < MIN_STROKE) {
-      this.resetPreview("Проведи линию подлиннее");
+      this.resetPreview(text("longerLine"));
       return;
     }
 
     const shield = buildShield(this.matter, stroke);
     if (!shield) {
-      this.resetPreview("Проведи линию подлиннее");
+      this.resetPreview(text("longerLine"));
       return;
     }
 
@@ -344,6 +359,7 @@ export class LabScene extends Phaser.Scene {
     this.ui.updateInk(stroke.used);
     this.renderLine(performance.now());
     this.phase = "attack";
+    this.audio.play("shield");
     this.ui.showPhase("attack");
     this.ui.setMission(this.level, this.filled, false);
     this.drawRig();
@@ -397,6 +413,7 @@ export class LabScene extends Phaser.Scene {
   }
 
   private launchDrone(launch: Launch) {
+    this.audio.play("launch");
     const launcher = this.level.launchers[launch.launcher];
     const direction = launchDirection(launcher);
     const position = { x: launcher.x + direction.x * 3, y: launcher.y + direction.y * 3 };
@@ -444,17 +461,17 @@ export class LabScene extends Phaser.Scene {
       const a = pair.bodyA.parent;
       const b = pair.bodyB.parent;
       if (a.label === "coolant" || b.label === "coolant") {
-        this.finish("lost", "Робот упал в хладагент");
+        this.finish("lost", text("coolant"));
         continue;
       }
       if ((a.label === "load" && b.label === "robot") || (b.label === "load" && a.label === "robot")) {
-        this.finish("lost", "Груз задел робота");
+        this.finish("lost", text("cargoHit"));
         continue;
       }
       const drone = a.label === "drone" ? a : b.label === "drone" ? b : null;
       if (!drone) continue;
       const other = a === drone ? b : a;
-      if (other.label === "robot") this.finish("lost", "Дрон задел робота");
+      if (other.label === "robot") this.finish("lost", text("droneHit"));
       const actor = this.drones.find(({ body }) => body === drone);
       if (!actor || this.elapsed < actor.bouncedUntil) continue;
       if (other === this.shield?.body) {
@@ -462,6 +479,7 @@ export class LabScene extends Phaser.Scene {
         const direction = a === drone ? 1 : -1;
         actor.reboundNormal = { x: normal.x * direction, y: normal.y * direction };
         this.impacts.push({ ...drone.position, at: this.elapsed });
+        this.audio.play("impact");
       }
       actor.bouncedUntil = this.elapsed + DRONE_BOUNCE_MS;
       actor.nextCourseCheck = actor.bouncedUntil;
@@ -537,6 +555,7 @@ export class LabScene extends Phaser.Scene {
         } else if (!inside) continue;
       }
       this.filled[i] = true;
+      this.audio.play("shield");
       changed = true;
     }
     if (changed) this.ui.setMission(this.level, this.filled, false);
@@ -587,11 +606,13 @@ export class LabScene extends Phaser.Scene {
       if (this.level.lamps?.length) this.walls = wallEdges(this.activePlatforms);
       this.nextFlightMap = this.elapsed;
       this.impacts.push({ x: platform.x, y: platform.y, at: this.elapsed });
+      this.audio.play("explosion");
       return false;
     });
   }
 
   update(time: number, delta: number) {
+    this.syncAudio();
     if (document.hidden || this.ui.menuOpen || isAdActive()) return;
     if (this.lineSkin.effect !== "none" && (this.stroke || this.shield)) {
       const frame = Math.floor(time / 32);
@@ -637,17 +658,17 @@ export class LabScene extends Phaser.Scene {
         return false;
       });
       if (hazardY !== undefined && this.robots.some(({ body }) => body.bounds.max.y >= hazardY)) {
-        this.finish("lost", "Робот упал в энергетический разлом");
+        this.finish("lost", text("rift"));
       } else if (this.robots.some(({ body: { position: { x, y } } }) => y > HEIGHT + 30 || y < -35 || x < -30 || x > WIDTH + 30)) {
-        this.finish("lost", "Робот упал с площадки");
+        this.finish("lost", text("fellOff"));
       }
       if (this.elapsed >= ROUND_MS - 0.001) {
         this.elapsed = ROUND_MS;
         const missing = this.level.receivers?.find((_, i) => !this.filled[i]);
         if (missing) {
-          const reason = { robot: "Робот не добрался до синего маяка", cargo: "Груз не попал в оранжевый приёмник", light: "Луч не зарядил фиолетовый датчик" };
-          this.finish("lost", missing.holdMs ? "Удержи робота в двойном синем кольце" : reason[missing.kind]);
-        } else this.finish("won", this.filled.length ? "Задание выполнено. Роботы в безопасности" : "Щит выдержал 10 секунд");
+          const reason = { robot: "missedBeacon", cargo: "missedReceiver", light: "missedSensor" } as const;
+          this.finish("lost", text(missing.holdMs ? "holdRobot" : reason[missing.kind]));
+        } else this.finish("won", text(this.filled.length ? "missionComplete" : "survived"));
       }
     }
     this.ui.updateClock(this.elapsed);
@@ -657,8 +678,19 @@ export class LabScene extends Phaser.Scene {
   private finish(phase: "won" | "lost", detail: string) {
     if (this.phase !== "attack") return;
     this.phase = phase;
+    this.syncAudio();
+    if (phase === "lost") this.audio.play("explosion");
+    this.audio.play(phase);
     const reward = phase === "won" && !this.debugPanel ? recordWin(this.level.id) : 0;
     this.ui.showPhase(phase, detail, reward, this.levelIndex + 1 < levels.length);
+  }
+
+  private syncAudio() {
+    this.audio.sync({
+      paused: this.ui.menuOpen || isAdActive(),
+      drawing: this.phase === "drawing" && performance.now() < this.drawingSoundUntil,
+      drones: this.phase === "attack" && this.drones.length > 0,
+    });
   }
 
   private renderActors() {

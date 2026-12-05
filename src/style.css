@@ -248,6 +248,9 @@ progress::-moz-progress-bar { background: var(--shield); }
 .controls p[data-state="attack"] span { background: var(--apricot); }
 .controls p[hidden] { display: none; }
 .control-buttons { display: flex; flex: none; align-items: center; gap: 7px; margin-inline-start: auto; }
+#sound-toggle { display: grid; place-items: center; min-width: 44px; padding-inline: 8px; }
+#sound-toggle .sound-cross, #sound-toggle[aria-pressed="true"] .sound-waves { display: none; }
+#sound-toggle[aria-pressed="true"] .sound-cross { display: block; }
 
 button {
   --button-face: var(--cream);

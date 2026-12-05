@@ -4,6 +4,8 @@ import { LabScene } from "./scene";
 import { HEIGHT, WIDTH } from "./level";
 import { setupGameShell } from "./ui";
 import { initializeRewards, setRewardPauseHandler } from "./rewarded";
+import { readProgress } from "./progress";
+import { applyAudioMute } from "./audio";
 import "./style.css";
 
 setupGameShell();
@@ -23,19 +25,13 @@ export const game = new Phaser.Game({
   scene: LabScene,
 });
 
-let previousMute = false;
-let mutedByPlatform = false;
 let muteRequested = false;
 function syncMute() {
-  if (!game.sound || mutedByPlatform === muteRequested) return;
-  mutedByPlatform = muteRequested;
-  const active = mutedByPlatform;
-  if (active) {
-    previousMute = game.sound.mute;
-    game.sound.mute = true;
-  } else game.sound.mute = previousMute;
+  if (!game.sound) return;
+  applyAudioMute(game, muteRequested || Boolean(readProgress().audioMuted));
 }
 game.events.once(Phaser.Core.Events.READY, syncMute);
+game.events.on("audio-settings-changed", syncMute);
 setRewardPauseHandler(active => {
   muteRequested = active;
   syncMute();

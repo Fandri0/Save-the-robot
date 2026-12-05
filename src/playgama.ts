@@ -1,4 +1,5 @@
 import type { PlaygamaBridge } from "@playgama/bridge";
+import { setPlaygamaLanguage } from "./localization";
 
 type AdCallbacks = {
   onOpen(): void;
@@ -25,8 +26,7 @@ export function connectPlaygama(sdk: PlaygamaBridge, onPlatformState: (paused: b
     onPlatformState(paused, audio);
   });
   onPlatformState(paused, audio);
-  const language = platform.language?.toLowerCase().split("-")[0];
-  document.documentElement.lang = language === "ru" ? language : "ru";
+  setPlaygamaLanguage(platform.language);
   sdk.setGameLoadingProgress(0);
 }
 
@@ -46,7 +46,8 @@ export function playgamaReady() {
 function adBridge() {
   if (!bridge) return;
   const { platform, PLATFORM_ID } = bridge;
-  if (platform.id === PLATFORM_ID.STANDALONE || platform.id === PLATFORM_ID.MOCK || platform.id === PLATFORM_ID.QA_TOOL) return;
+  // QA Tool must receive ad requests so its certification checks can run.
+  if (platform.id === PLATFORM_ID.STANDALONE || platform.id === PLATFORM_ID.MOCK) return;
   return bridge;
 }
 

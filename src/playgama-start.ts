@@ -2,6 +2,10 @@ import bridge from "@playgama/bridge";
 import { initializePlaygamaProgress } from "./progress";
 import { initializePlaygamaRewards } from "./rewarded";
 import "./style.css";
+import { setPlaygamaLanguage } from "./localization";
+
+bridge.gameVersion = "2026.12.05-qa-ads";
+setPlaygamaLanguage();
 
 const start = async () => {
   let timer: ReturnType<typeof setTimeout> | undefined;

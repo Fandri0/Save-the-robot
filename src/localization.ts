@@ -35,6 +35,8 @@ const messages = {
   restart: ["Restart", "Заново"],
   fullscreen: ["Full screen", "На весь экран"],
   exitFullscreen: ["Exit full screen", "Выйти из полноэкранного режима"],
+  enableSound: ["Turn sound on", "Включить звук"],
+  muteSound: ["Mute sound", "Выключить звук"],
   chooseLevel: ["Choose a level", "Выбери уровень"],
   closeLevels: ["Close level menu", "Закрыть меню уровней"],
   closeShop: ["Close shop", "Закрыть магазин"],

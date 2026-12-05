@@ -1,0 +1,46 @@
+DRAW GUARD — AUDIO SOURCES
+Downloaded: 2026-12-05
+
+All source recordings listed below are offered under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+Commercial use and modification are permitted; attribution is not required.
+Credits are retained here to document the source of each shipped asset.
+
+BACKGROUND MUSIC
+music.mp3 — "Puzzling" by Ruskerdax
+Source: https://opengameart.org/content/puzzling
+Original: https://opengameart.org/sites/default/files/ruskerdax_-_puzzling.mp3
+Author's notice: "As with everything I create, music and otherwise, this
+track is released to the public domain under the Creative Commons Zero
+Attribution License (CC0), meaning you are free to use, modify, or do
+anything you want with it with no restriction, including for commercial
+purposes"
+Changes: trailing silence removed, short edge fades, MP3 re-encoding.
+Played at 12% volume with looping enabled.
+
+PENCIL RECORDING
+drawing.mp3 — pencil_write, recorded by NachtmahrTV; packaged by AntumDeluge
+Source: https://opengameart.org/content/pencil-sounds
+Original recording: https://freesound.org/s/571800/
+Archive: https://opengameart.org/sites/default/files/pencil.zip
+Changes: loop boundary crossfaded and converted from FLAC to MP3.
+Original archive notice: licenses/pencil-sounds.txt
+
+SCI-FI EFFECTS
+By Kenney (www.kenney.nl), Sci-Fi Sounds 1.0
+Source: https://opengameart.org/content/sci-fi-sounds
+Archive: https://opengameart.org/sites/default/files/sci-fi_sounds.zip
+Original license: licenses/kenney-sci-fi.txt
+
+Shipped file       Original recording        Changes
+drone.mp3          engineCircular_000.ogg     Crossfaded loop, MP3 conversion
+explosion.mp3      explosionCrunch_000.ogg    MP3 conversion
+impact.mp3         impactMetal_000.ogg        MP3 conversion
+launch.mp3         laserSmall_000.ogg         MP3 conversion
+shield.mp3         forceField_000.ogg         Trim, fade-out, MP3 conversion
+ui.mp3             laserSmall_001.ogg         Trim, fade-out, MP3 conversion
+won.mp3            forceField_002.ogg         MP3 conversion
+lost.mp3           forceField_004.ogg         Lower pitch, MP3 conversion
+
+All audio ships within the game archive. No external audio requests are
+made by the game and no sound is synthesized at runtime.

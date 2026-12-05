@@ -47,6 +47,8 @@ try {
  assert.equal(await js('sdkChecks.initBeforeCanvas&&sdkChecks.storageBeforeCanvas&&sdkChecks.readyCanvas'),true);
  assert.equal(await js('document.documentElement.lang'),'en');
  assert.equal(await js('document.title'),'Save the Robot');
+ assert.equal(await js('document.querySelector("#game-shell").hidden'),false,'Game shell is visible after Bridge startup');
+ assert.equal(await js('document.querySelector("#status b").textContent'),'Draw a shield');
  for (const [requested, expected] of [['ru', 'ru'], ['es', 'en']]) {
    await send('Page.navigate',{url:origin+'/?lang='+requested});
    await wait('window.sdkChecks?.ready===1');
@@ -83,17 +85,17 @@ try {
    assert.equal(await js('document.querySelector("#shop-coins").textContent'),'50');
    checks.push(state+' and late reward event grant nothing');
  }
- const soundEvents=await js('(async()=>{const {game}=await import("/src/main.ts");const events=[];game.sound.on("mute",(_,value)=>events.push(value));emitSdk("audio",false);emitSdk("audio",true);return events})()');
+ const soundEvents=await js('(async()=>{const {game}=await import(performance.getEntriesByType("resource").find(e=>new URL(e.name).pathname==="/src/main.ts").name);const events=[];game.sound.on("mute",(_,value)=>events.push(value));emitSdk("audio",false);emitSdk("audio",true);return events})()');
  assert.deepEqual(soundEvents,[true,false]);
- const audioCheck=await js('(async()=>{const r=await import("/src/rewarded.ts");let mute=false;r.setRewardPauseHandler(v=>mute=v);emitSdk("pause",true);const a=r.isAdActive();emitSdk("audio",false);emitSdk("pause",false);const b=r.isAdActive();const muted=mute;emitSdk("audio",true);return {a,b,muted,after:mute}})()');
+ const audioCheck=await js('(async()=>{const r=await import(performance.getEntriesByType("resource").find(e=>new URL(e.name).pathname==="/src/rewarded.ts").name);let mute=false;r.setRewardPauseHandler(v=>mute=v);emitSdk("pause",true);const a=r.isAdActive();emitSdk("audio",false);emitSdk("pause",false);const b=r.isAdActive();const muted=mute;emitSdk("audio",true);return {a,b,muted,after:mute}})()');
  console.log('Audio:',audioCheck);
  assert.deepEqual(audioCheck,{a:true,b:false,muted:true,after:false});
  checks.push('Platform pause and audio reasons remain independent');
- await js('(async()=>{const r=await import("/src/rewarded.ts");await r.watchLevelTransition()})()');
+ await js('(async()=>{const r=await import(performance.getEntriesByType("resource").find(e=>new URL(e.name).pathname==="/src/rewarded.ts").name);await r.watchLevelTransition()})()');
  assert.equal(await js('sdkChecks.interstitialPlacement'),'level_transition');
  checks.push('Interstitial request closes and returns control');
  await js('bridge.platform.id="mock"');
- assert.equal(await js('(async()=>{const r=await import("/src/rewarded.ts");return r.rewardStatus().available})()'),false);
+ assert.equal(await js('(async()=>{const r=await import(performance.getEntriesByType("resource").find(e=>new URL(e.name).pathname==="/src/rewarded.ts").name);return r.rewardStatus().available})()'),false);
  checks.push('Local mock platform cannot grant real currency');
  for(const fault of ['init','storage']){
    await send('Page.navigate',{url:origin+'/?fail='+fault});
